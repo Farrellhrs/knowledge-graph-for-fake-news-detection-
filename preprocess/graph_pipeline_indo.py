@@ -1,3 +1,4 @@
+import os
 """
 GraphPipeline: A comprehensive knowledge graph generation pipeline for English news articles.
 
@@ -940,7 +941,7 @@ The government has also partnered with several local electric vehicle manufactur
     print("=" * 50)
     
     # Note: Replace with your actual Gemini API key
-    GEMINI_API_KEY = "AIzaSyAvMQynyVcZqvSqPQF3JRZDVaco5Lpa7iE"
+    GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
     
     try:
         # Initialize pipeline

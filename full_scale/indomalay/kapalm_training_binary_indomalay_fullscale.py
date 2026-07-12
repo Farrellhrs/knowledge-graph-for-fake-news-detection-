@@ -742,7 +742,7 @@ def main():
     
     # Load data
     logger.info("Loading Indo-Malay dataset...")
-    data_path = "dataset_sunda_malay__filtered_46k_no_dup.csv"
+    data_path = "../../dataset/dataset_indo_malay__filtered_46k_no_dup.csv"
     df = pd.read_csv(data_path)
     
     # Filter data to only include samples with available graphs

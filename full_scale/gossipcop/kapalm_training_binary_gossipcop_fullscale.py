@@ -729,7 +729,7 @@ def main():
     
     # Load data
     logger.info("Loading GossipCop dataset...")
-    data_path = "../../merged_dataset.csv"
+    data_path = "../../dataset/gossipcop_01.csv"
     df = pd.read_csv(data_path)
     
     # Filter data to only include samples with available graphs

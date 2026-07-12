@@ -36,8 +36,8 @@ from graph_pipeline import GraphPipeline
 from graph_io_utils import save_graph as save_graph_util
 
 # Configuration
-GEMINI_API_KEY = "AIzaSyAvMQynyVcZqvSqPQF3JRZDVaco5Lpa7iE"
-DATASET_PATH = "../dataset/dataset_sunda_malay__filtered_46k_no_dup.csv"
+GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
+DATASET_PATH = "../dataset/dataset_indo_malay__filtered_46k_no_dup.csv"
 OUTPUT_DIR = "../processed_graphs_indo_malay"
 
 # Global pipeline for multiprocessing (to avoid repeated initialization)
