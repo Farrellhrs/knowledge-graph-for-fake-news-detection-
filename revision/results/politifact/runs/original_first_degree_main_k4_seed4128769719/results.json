@@ -1,0 +1,63 @@
+{
+  "run": "original_first_degree_main_k4_seed4128769719",
+  "best_epoch": 1,
+  "best_val_f1": 0.4444444444444444,
+  "test_accuracy": 0.46472675656493967,
+  "test_precision": 0.5260404280618312,
+  "test_recall": 0.3764785975661646,
+  "test_f1": 0.4388671196865235,
+  "test_macro_f1": 0.4635875242921287,
+  "test_roc_auc": 0.470636951468751,
+  "training_time_sec": 4.820912172785029,
+  "mean_epoch_time_sec": 0.09641824345570058,
+  "peak_gpu_memory_gb": 0.288091648,
+  "device": "cuda",
+  "config": {
+    "model_name": "bert-base-uncased",
+    "max_seq_length": 512,
+    "batch_size": 32,
+    "learning_rate": 1e-05,
+    "num_epochs": 50,
+    "warmup_steps": 100,
+    "max_grad_norm": 1.0,
+    "hidden_dim": 768,
+    "gat_heads": 8,
+    "gat_dropout": 0.3,
+    "classifier_dropout": 0.3,
+    "pool_heads": 8,
+    "num_labels": 2,
+    "seed": 4128769719,
+    "k_shot": 4,
+    "model": "original",
+    "text_only": false,
+    "centrality_top_n": null,
+    "fine_mode": "first_degree",
+    "graph_variant": "main",
+    "ablation": "full",
+    "feature_cache": true,
+    "batching": "length_grouped",
+    "split_seed": 42,
+    "graph_coverage": {
+      "train": 0.875,
+      "val": 0.875,
+      "test": 0.9583155902531346
+    },
+    "graph_sizes_train": {
+      "coarse_nodes": {
+        "mean": 382.0,
+        "median": 429.0,
+        "p95": 624.5999999999999,
+        "max": 684
+      },
+      "fine_nodes": {
+        "mean": 35.285714285714285,
+        "median": 38.0,
+        "p95": 46.7,
+        "max": 47
+      }
+    },
+    "dataloader_workers": 2,
+    "mps_empty_cache_every": 0,
+    "trainable_params": 8758274
+  }
+}

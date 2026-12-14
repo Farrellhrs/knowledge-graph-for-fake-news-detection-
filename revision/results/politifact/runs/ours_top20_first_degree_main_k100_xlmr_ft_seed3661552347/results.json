@@ -1,0 +1,65 @@
+{
+  "run": "ours_top20_first_degree_main_k100_xlmr_ft_seed3661552347",
+  "best_epoch": 23,
+  "best_val_f1": 0.7596153846153846,
+  "test_accuracy": 0.6645944773745843,
+  "test_precision": 0.713094245204337,
+  "test_recall": 0.6657150272514923,
+  "test_f1": 0.6885906040268457,
+  "test_macro_f1": 0.6625910413617937,
+  "test_roc_auc": 0.7090744181043845,
+  "training_time_sec": 89.0499158029561,
+  "mean_epoch_time_sec": 1.7809983160591218,
+  "peak_gpu_memory_gb": 5.65754368,
+  "device": "cuda",
+  "config": {
+    "model_name": "xlm-roberta-base",
+    "max_seq_length": 512,
+    "batch_size": 16,
+    "learning_rate": 2e-05,
+    "num_epochs": 50,
+    "warmup_steps": 65,
+    "max_grad_norm": 1.0,
+    "hidden_dim": 768,
+    "gat_heads": 8,
+    "gat_dropout": 0.3,
+    "classifier_dropout": 0.3,
+    "pool_heads": 8,
+    "num_labels": 2,
+    "full_finetune": true,
+    "head_learning_rate": 0.0001,
+    "seed": 3661552347,
+    "k_shot": 100,
+    "model": "ours",
+    "text_only": false,
+    "centrality_top_n": 20,
+    "fine_mode": "first_degree",
+    "graph_variant": "main",
+    "ablation": "full",
+    "feature_cache": false,
+    "batching": "length_grouped",
+    "split_seed": 42,
+    "graph_coverage": {
+      "train": 0.97,
+      "val": 0.975,
+      "test": 0.9579779287745169
+    },
+    "graph_sizes_train": {
+      "coarse_nodes": {
+        "mean": 20.0,
+        "median": 20.0,
+        "p95": 20.0,
+        "max": 20
+      },
+      "fine_nodes": {
+        "mean": 2.484536082474227,
+        "median": 2.0,
+        "p95": 5.349999999999994,
+        "max": 14
+      }
+    },
+    "dataloader_workers": 2,
+    "mps_empty_cache_every": 0,
+    "trainable_params": 279714050
+  }
+}

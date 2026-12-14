@@ -1,0 +1,61 @@
+[18:02:01] queue item: impact+ablation [default seeds]
+[18:02:02] impact: 12 to run, 0 already finished, 1 in parallel
+[18:02:02] start  ours_top20_first_degree_noise_p50_seed2870320330
+[18:29:06] FAILED ours_top20_first_degree_noise_p50_seed2870320330 (exit -15, see /workspace/work/logs/ours_top20_first_degree_noise_p50_seed2870320330.log)
+[18:29:06] start  ours_top20_first_degree_noise_p100_seed2870320330
+[18:29:21] queue item: impact+ablation [default seeds]
+[18:29:22] impact: 12 to run, 0 already finished, 3 in parallel
+[18:29:22] start  ours_top20_first_degree_noise_p50_seed2870320330
+[18:29:22] start  ours_top20_first_degree_noise_p100_seed2870320330
+[18:29:22] start  ours_top20_first_degree_filtered_seed2870320330
+[18:30:04] FAILED ours_top20_first_degree_noise_p100_seed2870320330 (exit -15, see /workspace/work/logs/ours_top20_first_degree_noise_p100_seed2870320330.log)
+[18:30:04] start  ours_top20_first_degree_filtered_seed2870320330
+
+[18:52:15] stopping 3 running job(s); they resume on the next run (press Ctrl+C again to force)
+
+[18:52:15] stopping 1 running job(s); they resume on the next run (press Ctrl+C again to force)
+[18:52:18] paused ours_top20_first_degree_noise_p50_seed2870320330
+[18:52:18] paused ours_top20_first_degree_noise_p100_seed2870320330
+[18:52:18] paused ours_top20_first_degree_filtered_seed2870320330
+[18:52:19] paused ours_top20_first_degree_filtered_seed2870320330
+[18:53:07] queue item: impact+ablation [default seeds]
+[18:53:08] impact: 12 to run, 0 already finished, 3 in parallel
+[18:53:08] start  ours_top20_first_degree_noise_p50_seed2870320330
+[18:53:08] start  ours_top20_first_degree_noise_p100_seed2870320330
+[18:53:08] start  ours_top20_first_degree_filtered_seed2870320330
+[20:11:00] done   ours_top20_first_degree_noise_p50_seed2870320330 (77.9 min) [1/12]
+[20:11:00] start  ours_top20_legacy_main_seed2870320330
+[20:49:54] done   ours_top20_first_degree_noise_p100_seed2870320330 (116.8 min) [2/12]
+[20:49:54] start  ours_top20_first_degree_noise_p50_seed3702237268
+[21:03:02] done   ours_top20_first_degree_filtered_seed2870320330 (129.9 min) [3/12]
+[21:03:02] start  ours_top20_first_degree_noise_p100_seed3702237268
+[22:22:37] done   ours_top20_legacy_main_seed2870320330 (131.6 min) [4/12]
+[22:22:37] start  ours_top20_first_degree_filtered_seed3702237268
+[23:01:53] done   ours_top20_first_degree_noise_p50_seed3702237268 (132.0 min) [5/12]
+[23:01:53] start  ours_top20_legacy_main_seed3702237268
+[23:14:52] done   ours_top20_first_degree_noise_p100_seed3702237268 (131.8 min) [6/12]
+[23:14:52] start  ours_top20_first_degree_noise_p50_seed3349891312
+[00:33:59] done   ours_top20_first_degree_filtered_seed3702237268 (131.4 min) [7/12]
+[00:33:59] start  ours_top20_first_degree_noise_p100_seed3349891312
+[01:13:33] done   ours_top20_legacy_main_seed3702237268 (131.7 min) [8/12]
+[01:13:33] start  ours_top20_first_degree_filtered_seed3349891312
+[01:26:35] done   ours_top20_first_degree_noise_p50_seed3349891312 (131.7 min) [9/12]
+[01:26:35] start  ours_top20_legacy_main_seed3349891312
+[02:42:00] queue waiting for PID 2948
+[02:45:51] done   ours_top20_first_degree_noise_p100_seed3349891312 (131.9 min) [10/12]
+[03:19:00] done   ours_top20_first_degree_filtered_seed3349891312 (125.5 min) [11/12]
+[03:29:14] done   ours_top20_legacy_main_seed3349891312 (122.6 min) [12/12]
+[03:29:14] impact: all finished
+[03:29:30] queue item: ablation [2870320330]
+[03:29:31] ablation: 2 to run, 0 already finished, 3 in parallel
+[03:29:31] start  ours_top20_first_degree_main_wo_gp_seed2870320330
+[03:29:31] start  ours_top20_first_degree_main_wo_in_seed2870320330
+[05:11:03] done   ours_top20_first_degree_main_wo_gp_seed2870320330 (101.5 min) [1/2]
+[05:19:37] done   ours_top20_first_degree_main_wo_in_seed2870320330 (110.1 min) [2/2]
+[05:19:37] ablation: all finished
+[05:19:37] All requested stages finished.
+[05:19:37] queue item exit 0: ablation
+[05:19:37] queue finished
+stopping pod pkuuco5mgn40ac
+Runpod config file not found, please run `runpodctl config` to create it
+pod "pkuuco5mgn40ac" stopped

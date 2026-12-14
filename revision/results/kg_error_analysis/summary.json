@@ -1,0 +1,732 @@
+{
+  "ner": {
+    "all": {
+      "articles": 56124,
+      "raw_spans": 957064,
+      "kept_mentions": 623967,
+      "dropped_low_score": 237594,
+      "dropped_short": 95503,
+      "subword_fragments_kept_pct": 2.48,
+      "kept_per_article_mean": 11.12,
+      "kept_per_article_median": 9.0,
+      "articles_without_kept_mention_pct": 1.81,
+      "non_entity_type_kept_pct": 21.44,
+      "type_distribution_pct": {
+        "PER": 43.79,
+        "ORG": 12.04,
+        "CRD": 9.68,
+        "GPE": 9.26,
+        "DAT": 6.99,
+        "NOR": 4.37,
+        "PRD": 3.59,
+        "EVT": 2.61,
+        "QTY": 2.3,
+        "ORD": 2.14,
+        "LOC": 1.9,
+        "REG": 0.69,
+        "MON": 0.2,
+        "LAW": 0.2,
+        "TIM": 0.07,
+        "WOA": 0.07,
+        "PRC": 0.05,
+        "FAC": 0.04
+      }
+    },
+    "id": {
+      "articles": 18705,
+      "raw_spans": 54878,
+      "kept_mentions": 45860,
+      "dropped_low_score": 6029,
+      "dropped_short": 2989,
+      "subword_fragments_kept_pct": 1.04,
+      "kept_per_article_mean": 2.45,
+      "kept_per_article_median": 2.0,
+      "articles_without_kept_mention_pct": 3.35,
+      "non_entity_type_kept_pct": 8.05,
+      "type_distribution_pct": {
+        "PER": 35.43,
+        "NOR": 25.64,
+        "GPE": 8.67,
+        "EVT": 7.15,
+        "ORG": 5.63,
+        "PRD": 4.56,
+        "DAT": 3.1,
+        "LOC": 2.03,
+        "CRD": 1.5,
+        "LAW": 1.43,
+        "QTY": 1.3,
+        "MON": 1.28,
+        "REG": 1.02,
+        "PRC": 0.53,
+        "ORD": 0.32,
+        "FAC": 0.22,
+        "WOA": 0.15,
+        "TIM": 0.03
+      }
+    },
+    "ms": {
+      "articles": 37419,
+      "raw_spans": 902186,
+      "kept_mentions": 578107,
+      "dropped_low_score": 231565,
+      "dropped_short": 92514,
+      "subword_fragments_kept_pct": 2.6,
+      "kept_per_article_mean": 15.45,
+      "kept_per_article_median": 15.0,
+      "articles_without_kept_mention_pct": 1.04,
+      "non_entity_type_kept_pct": 22.5,
+      "type_distribution_pct": {
+        "PER": 44.45,
+        "ORG": 12.55,
+        "CRD": 10.33,
+        "GPE": 9.31,
+        "DAT": 7.3,
+        "PRD": 3.52,
+        "NOR": 2.68,
+        "QTY": 2.38,
+        "ORD": 2.28,
+        "EVT": 2.25,
+        "LOC": 1.89,
+        "REG": 0.66,
+        "MON": 0.12,
+        "LAW": 0.1,
+        "TIM": 0.08,
+        "WOA": 0.07,
+        "FAC": 0.03,
+        "PRC": 0.01
+      }
+    },
+    "token_truncated_articles": 55,
+    "kept_unique_mentions": 106626
+  },
+  "normalization": {
+    "llm_model": "gpt-5.6-luna",
+    "unique_mentions": 106626,
+    "changed_by_llm": 104958,
+    "changed_by_llm_pct": 98.44,
+    "llm_omitted_mention": 53,
+    "mention_level": {
+      "rows": 491468,
+      "has_candidate_raw_pct": 79.82,
+      "has_candidate_normalized_pct": 89.18,
+      "normalization_rescued_link": 53229,
+      "normalization_lost_link": 7259,
+      "same_qid_pct_when_both_linked": 75.09,
+      "changed_mentions": 465151,
+      "changed_mentions_qid_changed": 149124
+    }
+  },
+  "linking": {
+    "all": {
+      "entities_after_normalization": 491468,
+      "status_pct": {
+        "linked": 88.56,
+        "no_match": 10.82,
+        "duplicate_qid": 0.62
+      },
+      "status_counts": {
+        "linked": 435249,
+        "no_match": 53196,
+        "duplicate_qid": 3023
+      },
+      "failed_to_map_pct": 10.82,
+      "request_failed": 0,
+      "linked_per_article_mean": 7.76,
+      "articles_with_graph_pct": 95.94,
+      "articles_with_graph": 53848,
+      "link_rate_by_type_pct": {
+        "CRD": 89.98,
+        "DAT": 95.85,
+        "EVT": 70.67,
+        "FAC": 74.69,
+        "GPE": 98.46,
+        "LAW": 49.33,
+        "LOC": 74.68,
+        "MON": 38.98,
+        "NOR": 79.52,
+        "ORD": 100.0,
+        "ORG": 77.77,
+        "PER": 92.51,
+        "PRC": 44.48,
+        "PRD": 79.15,
+        "QTY": 88.17,
+        "REG": 97.17,
+        "TIM": 65.86,
+        "WOA": 68.22
+      },
+      "idlang_search_has_candidate_pct": 89.68,
+      "en_vs_id_same_top1_pct": 74.73,
+      "plausibility_pct": {
+        "likely_incorrect": 50.34,
+        "suspicious": 28.03,
+        "plausible": 21.63
+      },
+      "flags_pct": {
+        "invalid_target": 0.06,
+        "non_entity_type": 23.78,
+        "type_mismatch": 53.81,
+        "lexical_mismatch": 37.5
+      },
+      "linked_items_with_id_label_pct": 44.31,
+      "linked_items_with_ms_label_pct": 39.96,
+      "plausibility_by_type_pct": {
+        "CRD": {
+          "likely_incorrect": 100.0
+        },
+        "DAT": {
+          "likely_incorrect": 100.0
+        },
+        "EVT": {
+          "likely_incorrect": 40.37,
+          "suspicious": 37.79,
+          "plausible": 21.84
+        },
+        "FAC": {
+          "likely_incorrect": 46.45,
+          "suspicious": 37.16,
+          "plausible": 16.39
+        },
+        "GPE": {
+          "plausible": 50.94,
+          "likely_incorrect": 29.37,
+          "suspicious": 19.69
+        },
+        "LAW": {
+          "suspicious": 49.15,
+          "likely_incorrect": 42.18,
+          "plausible": 8.67
+        },
+        "LOC": {
+          "plausible": 36.84,
+          "likely_incorrect": 36.56,
+          "suspicious": 26.6
+        },
+        "MON": {
+          "likely_incorrect": 100.0
+        },
+        "NOR": {
+          "plausible": 39.87,
+          "suspicious": 31.3,
+          "likely_incorrect": 28.83
+        },
+        "ORD": {
+          "likely_incorrect": 100.0
+        },
+        "ORG": {
+          "suspicious": 36.54,
+          "likely_incorrect": 36.39,
+          "plausible": 27.06
+        },
+        "PER": {
+          "suspicious": 39.73,
+          "likely_incorrect": 36.14,
+          "plausible": 24.13
+        },
+        "PRC": {
+          "likely_incorrect": 100.0
+        },
+        "PRD": {
+          "suspicious": 53.1,
+          "likely_incorrect": 29.72,
+          "plausible": 17.18
+        },
+        "QTY": {
+          "likely_incorrect": 100.0
+        },
+        "REG": {
+          "suspicious": 56.67,
+          "likely_incorrect": 34.84,
+          "plausible": 8.49
+        },
+        "TIM": {
+          "likely_incorrect": 100.0
+        },
+        "WOA": {
+          "likely_incorrect": 42.35,
+          "suspicious": 31.6,
+          "plausible": 26.06
+        }
+      }
+    },
+    "id": {
+      "entities_after_normalization": 45641,
+      "status_pct": {
+        "linked": 81.23,
+        "no_match": 18.74,
+        "duplicate_qid": 0.04
+      },
+      "status_counts": {
+        "linked": 37072,
+        "no_match": 8551,
+        "duplicate_qid": 18
+      },
+      "failed_to_map_pct": 18.74,
+      "request_failed": 0,
+      "linked_per_article_mean": 1.98,
+      "articles_with_graph_pct": 90.91,
+      "articles_with_graph": 17005,
+      "link_rate_by_type_pct": {
+        "CRD": 78.43,
+        "DAT": 93.17,
+        "EVT": 71.38,
+        "FAC": 61.0,
+        "GPE": 98.82,
+        "LAW": 34.66,
+        "LOC": 59.65,
+        "MON": 14.41,
+        "NOR": 72.83,
+        "ORD": 100.0,
+        "ORG": 62.96,
+        "PER": 93.58,
+        "PRC": 45.64,
+        "PRD": 75.43,
+        "QTY": 80.17,
+        "REG": 90.67,
+        "TIM": 73.33,
+        "WOA": 72.86
+      },
+      "idlang_search_has_candidate_pct": 81.02,
+      "en_vs_id_same_top1_pct": 77.92,
+      "plausibility_pct": {
+        "plausible": 43.25,
+        "likely_incorrect": 41.53,
+        "suspicious": 15.22
+      },
+      "flags_pct": {
+        "invalid_target": 0.14,
+        "non_entity_type": 7.25,
+        "type_mismatch": 49.16,
+        "lexical_mismatch": 37.34
+      },
+      "linked_items_with_id_label_pct": 56.02,
+      "linked_items_with_ms_label_pct": 45.59,
+      "plausibility_by_type_pct": {
+        "CRD": {
+          "likely_incorrect": 100.0
+        },
+        "DAT": {
+          "likely_incorrect": 100.0
+        },
+        "EVT": {
+          "plausible": 50.28,
+          "likely_incorrect": 29.8,
+          "suspicious": 19.92
+        },
+        "FAC": {
+          "likely_incorrect": 40.98,
+          "suspicious": 29.51,
+          "plausible": 29.51
+        },
+        "GPE": {
+          "plausible": 64.61,
+          "likely_incorrect": 30.07,
+          "suspicious": 5.33
+        },
+        "LAW": {
+          "suspicious": 45.13,
+          "likely_incorrect": 45.13,
+          "plausible": 9.73
+        },
+        "LOC": {
+          "plausible": 41.05,
+          "likely_incorrect": 39.6,
+          "suspicious": 19.35
+        },
+        "MON": {
+          "likely_incorrect": 100.0
+        },
+        "NOR": {
+          "plausible": 51.38,
+          "likely_incorrect": 28.76,
+          "suspicious": 19.86
+        },
+        "ORD": {
+          "likely_incorrect": 100.0
+        },
+        "ORG": {
+          "likely_incorrect": 43.65,
+          "plausible": 31.74,
+          "suspicious": 24.61
+        },
+        "PER": {
+          "plausible": 46.48,
+          "likely_incorrect": 42.43,
+          "suspicious": 11.09
+        },
+        "PRC": {
+          "likely_incorrect": 100.0
+        },
+        "PRD": {
+          "likely_incorrect": 46.59,
+          "suspicious": 45.51,
+          "plausible": 7.9
+        },
+        "QTY": {
+          "likely_incorrect": 100.0
+        },
+        "REG": {
+          "suspicious": 57.66,
+          "likely_incorrect": 39.0,
+          "plausible": 3.35
+        },
+        "TIM": {
+          "likely_incorrect": 100.0
+        },
+        "WOA": {
+          "likely_incorrect": 43.14,
+          "suspicious": 29.41,
+          "plausible": 27.45
+        }
+      }
+    },
+    "ms": {
+      "entities_after_normalization": 445827,
+      "status_pct": {
+        "linked": 89.31,
+        "no_match": 10.01,
+        "duplicate_qid": 0.67
+      },
+      "status_counts": {
+        "linked": 398177,
+        "no_match": 44645,
+        "duplicate_qid": 3005
+      },
+      "failed_to_map_pct": 10.01,
+      "request_failed": 0,
+      "linked_per_article_mean": 10.64,
+      "articles_with_graph_pct": 98.46,
+      "articles_with_graph": 36843,
+      "link_rate_by_type_pct": {
+        "CRD": 90.14,
+        "DAT": 95.96,
+        "EVT": 70.48,
+        "FAC": 84.14,
+        "GPE": 98.42,
+        "LAW": 67.04,
+        "LOC": 76.03,
+        "MON": 62.98,
+        "NOR": 85.69,
+        "ORD": 100.0,
+        "ORG": 78.37,
+        "PER": 92.42,
+        "PRC": 37.5,
+        "PRD": 79.63,
+        "QTY": 88.54,
+        "REG": 98.43,
+        "TIM": 65.61,
+        "WOA": 67.37
+      },
+      "idlang_search_has_candidate_pct": 90.56,
+      "en_vs_id_same_top1_pct": 74.44,
+      "plausibility_pct": {
+        "likely_incorrect": 51.16,
+        "suspicious": 29.22,
+        "plausible": 19.61
+      },
+      "flags_pct": {
+        "invalid_target": 0.05,
+        "non_entity_type": 25.32,
+        "type_mismatch": 54.24,
+        "lexical_mismatch": 37.51
+      },
+      "linked_items_with_id_label_pct": 43.22,
+      "linked_items_with_ms_label_pct": 39.44,
+      "plausibility_by_type_pct": {
+        "CRD": {
+          "likely_incorrect": 100.0
+        },
+        "DAT": {
+          "likely_incorrect": 100.0
+        },
+        "EVT": {
+          "likely_incorrect": 43.27,
+          "suspicious": 42.68,
+          "plausible": 14.04
+        },
+        "FAC": {
+          "likely_incorrect": 49.18,
+          "suspicious": 40.98,
+          "plausible": 9.84
+        },
+        "GPE": {
+          "plausible": 49.41,
+          "likely_incorrect": 29.29,
+          "suspicious": 21.3
+        },
+        "LAW": {
+          "suspicious": 51.66,
+          "likely_incorrect": 40.33,
+          "plausible": 8.01
+        },
+        "LOC": {
+          "plausible": 36.54,
+          "likely_incorrect": 36.35,
+          "suspicious": 27.11
+        },
+        "MON": {
+          "likely_incorrect": 100.0
+        },
+        "NOR": {
+          "suspicious": 40.27,
+          "plausible": 30.83,
+          "likely_incorrect": 28.9
+        },
+        "ORD": {
+          "likely_incorrect": 100.0
+        },
+        "ORG": {
+          "suspicious": 36.94,
+          "likely_incorrect": 36.16,
+          "plausible": 26.91
+        },
+        "PER": {
+          "suspicious": 42.27,
+          "likely_incorrect": 35.58,
+          "plausible": 22.15
+        },
+        "PRC": {
+          "likely_incorrect": 100.0
+        },
+        "PRD": {
+          "suspicious": 54.02,
+          "likely_incorrect": 27.66,
+          "plausible": 18.31
+        },
+        "QTY": {
+          "likely_incorrect": 100.0
+        },
+        "REG": {
+          "suspicious": 56.49,
+          "likely_incorrect": 34.09,
+          "plausible": 9.42
+        },
+        "TIM": {
+          "likely_incorrect": 100.0
+        },
+        "WOA": {
+          "likely_incorrect": 42.19,
+          "suspicious": 32.03,
+          "plausible": 25.78
+        }
+      }
+    }
+  },
+  "neighbourhood": {
+    "unique_main_entities": 49085,
+    "level1_entities": {
+      "count": 49085.0,
+      "mean": 5.08,
+      "std": 3.29,
+      "min": 0.0,
+      "25%": 2.0,
+      "50%": 4.0,
+      "75%": 7.0,
+      "95%": 11.0,
+      "max": 20.0
+    },
+    "level2_entities": {
+      "count": 49085.0,
+      "mean": 13.59,
+      "std": 9.95,
+      "min": 0.0,
+      "25%": 6.0,
+      "50%": 11.0,
+      "75%": 19.0,
+      "95%": 33.0,
+      "max": 85.0
+    },
+    "level3_entities": {
+      "count": 49085.0,
+      "mean": 21.86,
+      "std": 12.82,
+      "min": 0.0,
+      "25%": 11.0,
+      "50%": 21.0,
+      "75%": 32.0,
+      "95%": 44.0,
+      "max": 67.0
+    },
+    "subgraph_nodes": {
+      "count": 49085.0,
+      "mean": 154.01,
+      "std": 87.61,
+      "min": 1.0,
+      "25%": 80.0,
+      "50%": 143.0,
+      "75%": 223.0,
+      "95%": 303.0,
+      "max": 537.0
+    },
+    "empty_level1_pct": 0.93,
+    "basic_fallback_pct": 0.1,
+    "subgraphs_with_fetch_failure_pct": 0.27,
+    "relationship_noise_by_level": {
+      "level1": {
+        "relationships": 583286,
+        "external_id_pct": 35.15,
+        "literal_value_pct": 53.65,
+        "top_properties": [
+          [
+            "Freebase ID",
+            10531
+          ],
+          [
+            "occupation",
+            10129
+          ],
+          [
+            "image",
+            6479
+          ],
+          [
+            "P569",
+            6087
+          ],
+          [
+            "category's main topic",
+            5786
+          ],
+          [
+            "languages spoken, written or signed",
+            5478
+          ],
+          [
+            "topic's main category",
+            5113
+          ],
+          [
+            "has part(s)",
+            5045
+          ],
+          [
+            "part of",
+            4993
+          ],
+          [
+            "official website",
+            4874
+          ]
+        ]
+      },
+      "level2": {
+        "relationships": 1435202,
+        "external_id_pct": 22.18,
+        "literal_value_pct": 38.95,
+        "top_properties": [
+          [
+            "Freebase ID",
+            31157
+          ],
+          [
+            "occupation",
+            28430
+          ],
+          [
+            "topic's main category",
+            21803
+          ],
+          [
+            "part of",
+            20854
+          ],
+          [
+            "located in the administrative territorial entity",
+            16843
+          ],
+          [
+            "category's main topic",
+            16465
+          ],
+          [
+            "instance of",
+            16318
+          ],
+          [
+            "image",
+            15855
+          ],
+          [
+            "Google Knowledge Graph ID",
+            14449
+          ],
+          [
+            "different from",
+            14042
+          ]
+        ]
+      },
+      "level3": {
+        "relationships": 2074859,
+        "external_id_pct": 14.32,
+        "literal_value_pct": 28.52,
+        "top_properties": [
+          [
+            "Freebase ID",
+            43153
+          ],
+          [
+            "topic's main category",
+            37901
+          ],
+          [
+            "subclass of",
+            36062
+          ],
+          [
+            "instance of",
+            29389
+          ],
+          [
+            "category's main topic",
+            28608
+          ],
+          [
+            "category combines topics",
+            28296
+          ],
+          [
+            "depicts",
+            27642
+          ],
+          [
+            "located in the administrative territorial entity",
+            27493
+          ],
+          [
+            "different from",
+            26932
+          ],
+          [
+            "genre",
+            24749
+          ]
+        ]
+      }
+    },
+    "median_size_by_link_verdict": {
+      "likely_incorrect": {
+        "l1_entities": 3.0,
+        "l2_entities": 8.0,
+        "nodes": 100.0
+      },
+      "plausible": {
+        "l1_entities": 5.0,
+        "l2_entities": 14.0,
+        "nodes": 171.0
+      },
+      "suspicious": {
+        "l1_entities": 2.0,
+        "l2_entities": 8.0,
+        "nodes": 93.0
+      }
+    }
+  },
+  "pruning": {
+    "graphs_sampled": 5000,
+    "nodes_median": 851.0,
+    "nodes_p95": 2473.05,
+    "main_entities_surviving_pruning_pct_mean": 63.49,
+    "literal_nodes_in_pruned_graph_pct_mean": 0.38,
+    "interaction_node_kept_pct": 23.22
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "run": "xlmr_ft_seed3661552347",
+  "best_val_f1": 0.9356972744112199,
+  "test_accuracy": 0.9540352752538749,
+  "test_precision": 0.9376332622601279,
+  "test_recall": 0.9257894736842105,
+  "test_f1": 0.9316737288135594,
+  "test_macro_f1": 0.9485214281651689,
+  "test_roc_auc": 0.9876767261541951,
+  "training_time_sec": 1734.9153923471458,
+  "device": "cuda",
+  "config": {
+    "model_name": "xlm-roberta-base",
+    "lr": 2e-05,
+    "epochs": 4,
+    "batch_size": 16,
+    "seed": 3661552347,
+    "k_shot": null,
+    "max_len": 512,
+    "fine_tuning": "full",
+    "batching": "length_grouped",
+    "split_seed": 42
+  }
+}

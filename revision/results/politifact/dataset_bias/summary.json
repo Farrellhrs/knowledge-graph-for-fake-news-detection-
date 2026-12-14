@@ -1,0 +1,93 @@
+{
+  "label_by_source": [
+    {
+      "source": "politifact",
+      "n": 21151,
+      "fake_share": 0.556
+    }
+  ],
+  "label_by_language": [
+    {
+      "language": "en",
+      "n": 21151,
+      "fake_share": 0.556
+    }
+  ],
+  "cramers_v_source_label": NaN,
+  "cramers_v_language_label": NaN,
+  "share_articles_from_single_label_sources": 0.0,
+  "indonesian_label_fully_determined_by_source": false,
+  "shallow_baselines": [
+    {
+      "features": "majority class",
+      "f1_fake": 0.7145,
+      "macro_f1": 0.3572,
+      "f1_fake_id": NaN,
+      "f1_fake_ms": NaN
+    },
+    {
+      "features": "language only",
+      "f1_fake": 0.7145,
+      "macro_f1": 0.3572,
+      "f1_fake_id": NaN,
+      "f1_fake_ms": NaN
+    },
+    {
+      "features": "length / format features",
+      "f1_fake": 0.6749,
+      "macro_f1": 0.5561,
+      "f1_fake_id": NaN,
+      "f1_fake_ms": NaN
+    },
+    {
+      "features": "TF-IDF word 1-2 grams",
+      "f1_fake": 0.7439,
+      "macro_f1": 0.719,
+      "f1_fake_id": NaN,
+      "f1_fake_ms": NaN
+    },
+    {
+      "features": "TF-IDF char 2-5 grams",
+      "f1_fake": 0.7457,
+      "macro_f1": 0.7197,
+      "f1_fake_id": NaN,
+      "f1_fake_ms": NaN
+    }
+  ],
+  "top_fake_cues": [
+    "no",
+    "wrong",
+    "posts",
+    "wrongly",
+    "didnt",
+    "false",
+    "not",
+    "posts no",
+    "falsely",
+    "facebook",
+    "claim",
+    "facebook posts",
+    "viral",
+    "claims",
+    "image"
+  ],
+  "top_real_cues": [
+    "yes",
+    "right",
+    "correct",
+    "half",
+    "more",
+    "obama https",
+    "in",
+    "than",
+    "percent",
+    "says donald",
+    "since",
+    "factchecks 2008",
+    "million",
+    "2008",
+    "of"
+  ],
+  "test_articles_with_normalised_duplicate_in_train": 0,
+  "test_duplicate_share": 0.0
+}

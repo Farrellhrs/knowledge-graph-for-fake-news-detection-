@@ -1,0 +1,118 @@
+{
+  "label_by_source": [
+    {
+      "source": "cnn",
+      "n": 4581,
+      "fake_share": 0.0
+    },
+    {
+      "source": "kompas",
+      "n": 2744,
+      "fake_share": 0.0
+    },
+    {
+      "source": "malaya",
+      "n": 37419,
+      "fake_share": 0.3313
+    },
+    {
+      "source": "tempo",
+      "n": 4779,
+      "fake_share": 0.0
+    },
+    {
+      "source": "turnbackhoax",
+      "n": 6601,
+      "fake_share": 1.0
+    }
+  ],
+  "label_by_language": [
+    {
+      "language": "id",
+      "n": 18705,
+      "fake_share": 0.3529
+    },
+    {
+      "language": "ms",
+      "n": 37419,
+      "fake_share": 0.3313
+    }
+  ],
+  "cramers_v_source_label": 0.5834,
+  "cramers_v_language_label": 0.0215,
+  "share_articles_from_single_label_sources": 0.3333,
+  "indonesian_label_fully_determined_by_source": true,
+  "shallow_baselines": [
+    {
+      "features": "majority class",
+      "f1_fake": 0.0,
+      "macro_f1": 0.3981,
+      "f1_fake_id": NaN,
+      "f1_fake_ms": NaN
+    },
+    {
+      "features": "language only",
+      "f1_fake": 0.0,
+      "macro_f1": 0.3981,
+      "f1_fake_id": 0.0,
+      "f1_fake_ms": 0.0
+    },
+    {
+      "features": "length / format features",
+      "f1_fake": 0.243,
+      "macro_f1": 0.5302,
+      "f1_fake_id": 0.5761,
+      "f1_fake_ms": 0.0
+    },
+    {
+      "features": "TF-IDF word 1-2 grams",
+      "f1_fake": 0.8701,
+      "macro_f1": 0.9047,
+      "f1_fake_id": 0.8889,
+      "f1_fake_ms": 0.8603
+    },
+    {
+      "features": "TF-IDF char 2-5 grams",
+      "f1_fake": 0.8722,
+      "macro_f1": 0.9057,
+      "f1_fake_id": 0.9323,
+      "f1_fake_ms": 0.8408
+    }
+  ],
+  "top_fake_cues": [
+    "2016",
+    "video",
+    "clinton",
+    "sumber",
+    "oktober",
+    "november 2016",
+    "november",
+    "foto",
+    "anti",
+    "artikel",
+    "bukit",
+    "oktober 2016",
+    "oleh",
+    "orang dalam",
+    "hillary"
+  ],
+  "top_real_cues": [
+    "politik",
+    "mr",
+    "katanya",
+    "soal",
+    "musim",
+    "breitbart",
+    "2017",
+    "di twitter",
+    "kata",
+    "dpr",
+    "pada hari",
+    "twitter",
+    "episod",
+    "encik",
+    "parpol"
+  ],
+  "test_articles_with_normalised_duplicate_in_train": 0,
+  "test_duplicate_share": 0.0
+}

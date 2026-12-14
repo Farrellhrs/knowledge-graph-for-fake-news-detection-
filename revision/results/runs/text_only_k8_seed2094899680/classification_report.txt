@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+        real     0.6672    0.7026    0.6844     37109
+        fake     0.3513    0.3148    0.3320     18983
+
+    accuracy                         0.5713     56092
+   macro avg     0.5092    0.5087    0.5082     56092
+weighted avg     0.5603    0.5713    0.5652     56092

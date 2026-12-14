@@ -4,6 +4,13 @@ A lightweight adaptation of **KAPALM** (Knowledge grAPh Augmented Language Model
 
 > Research conducted at Telkom University, School of Computing (Wiharja, Maharani, Habibie, Tedjasukmana, Richasdy, Yakub).
 
+> **Revised version (IndoMalayHoax-56k).** The code, data and per-seed results of the revised manuscript are in
+> [`revision/`](revision/README.md): the 56,124-article dataset (`dataset/indomalayhoax_56k.csv`, Git LFS), the
+> knowledge-graph pipeline, training code (including the fully fine-tuned XLM-RoBERTa variant and its matched
+> control), significance tests, wrong-link experiments, predictions of every run on all 10 seeds, and the
+> implementation details of Section 4.2 ([`revision/IMPLEMENTATION_DETAILS.md`](revision/IMPLEMENTATION_DETAILS.md)).
+> The description below is of the originally submitted version.
+
 ## Architecture
 
 ```

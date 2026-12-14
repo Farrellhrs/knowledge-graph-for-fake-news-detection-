@@ -1,0 +1,14 @@
+# conda create -n kapalm python=3.12 && conda activate kapalm && pip install -r revision/requirements.txt
+torch>=2.5
+torch-geometric>=2.6
+transformers>=4.44,<5
+networkx>=3.0
+pandas>=2.0
+pyarrow
+numpy
+scikit-learn
+scipy
+tqdm
+requests
+openpyxl
+openai>=1.40

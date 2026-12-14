@@ -1,0 +1,401 @@
+{
+  "ner": {
+    "all": {
+      "articles": 20615,
+      "raw_spans": 59609,
+      "kept_mentions": 49464,
+      "dropped_low_score": 2854,
+      "dropped_short": 7291,
+      "subword_fragments_kept_pct": 15.06,
+      "kept_per_article_mean": 2.4,
+      "kept_per_article_median": 2.0,
+      "articles_without_kept_mention_pct": 3.69,
+      "non_entity_type_kept_pct": 0.0,
+      "type_distribution_pct": {
+        "PER": 61.72,
+        "MISC": 26.08,
+        "ORG": 8.51,
+        "LOC": 3.69
+      }
+    },
+    "en": {
+      "articles": 20615,
+      "raw_spans": 59609,
+      "kept_mentions": 49464,
+      "dropped_low_score": 2854,
+      "dropped_short": 7291,
+      "subword_fragments_kept_pct": 15.06,
+      "kept_per_article_mean": 2.4,
+      "kept_per_article_median": 2.0,
+      "articles_without_kept_mention_pct": 3.69,
+      "non_entity_type_kept_pct": 0.0,
+      "type_distribution_pct": {
+        "PER": 61.72,
+        "MISC": 26.08,
+        "ORG": 8.51,
+        "LOC": 3.69
+      }
+    },
+    "token_truncated_articles": 0,
+    "kept_unique_mentions": 15356
+  },
+  "normalization": {
+    "llm_model": "qwen2.5-72b-instruct-awq",
+    "unique_mentions": 15356,
+    "changed_by_llm": 5702,
+    "changed_by_llm_pct": 37.13,
+    "llm_omitted_mention": 17,
+    "mention_level": {
+      "rows": 49292,
+      "has_candidate_raw_pct": 80.76,
+      "has_candidate_normalized_pct": 86.43,
+      "normalization_rescued_link": 3169,
+      "normalization_lost_link": 373,
+      "same_qid_pct_when_both_linked": 93.44,
+      "changed_mentions": 14363,
+      "changed_mentions_qid_changed": 5754
+    }
+  },
+  "linking": {
+    "all": {
+      "entities_after_normalization": 49292,
+      "status_pct": {
+        "linked": 86.4,
+        "no_match": 13.57,
+        "duplicate_qid": 0.03
+      },
+      "status_counts": {
+        "linked": 42587,
+        "no_match": 6690,
+        "duplicate_qid": 15
+      },
+      "failed_to_map_pct": 13.57,
+      "request_failed": 0,
+      "linked_per_article_mean": 2.07,
+      "articles_with_graph_pct": 93.61,
+      "articles_with_graph": 19297,
+      "link_rate_by_type_pct": {
+        "LOC": 96.65,
+        "MISC": 78.34,
+        "ORG": 83.82,
+        "PER": 89.55
+      },
+      "idlang_search_has_candidate_pct": null,
+      "en_vs_id_same_top1_pct": null,
+      "plausibility_pct": {
+        "plausible": 50.43,
+        "suspicious": 24.83,
+        "likely_incorrect": 24.74
+      },
+      "flags_pct": {
+        "invalid_target": 0.11,
+        "non_entity_type": 0.0,
+        "type_mismatch": 41.7,
+        "lexical_mismatch": 32.48
+      },
+      "linked_items_with_id_label_pct": 47.4,
+      "linked_items_with_ms_label_pct": 40.63,
+      "plausibility_by_type_pct": {
+        "LOC": {
+          "plausible": 43.6,
+          "likely_incorrect": 33.03,
+          "suspicious": 23.37
+        },
+        "MISC": {
+          "plausible": 71.46,
+          "suspicious": 28.44,
+          "likely_incorrect": 0.1
+        },
+        "ORG": {
+          "suspicious": 48.93,
+          "likely_incorrect": 27.38,
+          "plausible": 23.68
+        },
+        "PER": {
+          "plausible": 46.55,
+          "likely_incorrect": 32.97,
+          "suspicious": 20.48
+        }
+      }
+    },
+    "en": {
+      "entities_after_normalization": 49292,
+      "status_pct": {
+        "linked": 86.4,
+        "no_match": 13.57,
+        "duplicate_qid": 0.03
+      },
+      "status_counts": {
+        "linked": 42587,
+        "no_match": 6690,
+        "duplicate_qid": 15
+      },
+      "failed_to_map_pct": 13.57,
+      "request_failed": 0,
+      "linked_per_article_mean": 2.07,
+      "articles_with_graph_pct": 93.61,
+      "articles_with_graph": 19297,
+      "link_rate_by_type_pct": {
+        "LOC": 96.65,
+        "MISC": 78.34,
+        "ORG": 83.82,
+        "PER": 89.55
+      },
+      "idlang_search_has_candidate_pct": null,
+      "en_vs_id_same_top1_pct": null,
+      "plausibility_pct": {
+        "plausible": 50.43,
+        "suspicious": 24.83,
+        "likely_incorrect": 24.74
+      },
+      "flags_pct": {
+        "invalid_target": 0.11,
+        "non_entity_type": 0.0,
+        "type_mismatch": 41.7,
+        "lexical_mismatch": 32.48
+      },
+      "linked_items_with_id_label_pct": 47.4,
+      "linked_items_with_ms_label_pct": 40.63,
+      "plausibility_by_type_pct": {
+        "LOC": {
+          "plausible": 43.6,
+          "likely_incorrect": 33.03,
+          "suspicious": 23.37
+        },
+        "MISC": {
+          "plausible": 71.46,
+          "suspicious": 28.44,
+          "likely_incorrect": 0.1
+        },
+        "ORG": {
+          "suspicious": 48.93,
+          "likely_incorrect": 27.38,
+          "plausible": 23.68
+        },
+        "PER": {
+          "plausible": 46.55,
+          "likely_incorrect": 32.97,
+          "suspicious": 20.48
+        }
+      }
+    }
+  },
+  "neighbourhood": {
+    "unique_main_entities": 9100,
+    "level1_entities": {
+      "count": 9100.0,
+      "mean": 5.16,
+      "std": 3.41,
+      "min": 0.0,
+      "25%": 2.0,
+      "50%": 5.0,
+      "75%": 7.0,
+      "95%": 11.0,
+      "max": 19.0
+    },
+    "level2_entities": {
+      "count": 9100.0,
+      "mean": 14.54,
+      "std": 10.31,
+      "min": 0.0,
+      "25%": 7.0,
+      "50%": 12.0,
+      "75%": 20.0,
+      "95%": 35.0,
+      "max": 76.0
+    },
+    "level3_entities": {
+      "count": 9100.0,
+      "mean": 22.84,
+      "std": 12.87,
+      "min": 0.0,
+      "25%": 12.0,
+      "50%": 23.0,
+      "75%": 33.0,
+      "95%": 44.0,
+      "max": 62.0
+    },
+    "subgraph_nodes": {
+      "count": 9100.0,
+      "mean": 161.71,
+      "std": 88.28,
+      "min": 1.0,
+      "25%": 84.0,
+      "50%": 158.0,
+      "75%": 232.0,
+      "95%": 306.0,
+      "max": 501.0
+    },
+    "empty_level1_pct": 1.4,
+    "basic_fallback_pct": 0.05,
+    "subgraphs_with_fetch_failure_pct": 0.19,
+    "relationship_noise_by_level": {
+      "level1": {
+        "relationships": 113109,
+        "external_id_pct": 40.34,
+        "literal_value_pct": 55.56,
+        "top_properties": [
+          [
+            "Freebase ID",
+            1865
+          ],
+          [
+            "occupation",
+            1638
+          ],
+          [
+            "sex or gender",
+            1518
+          ],
+          [
+            "cast member",
+            1326
+          ],
+          [
+            "performer",
+            1151
+          ],
+          [
+            "genre",
+            1094
+          ],
+          [
+            "languages spoken, written or signed",
+            1016
+          ],
+          [
+            "IMDb ID",
+            1010
+          ],
+          [
+            "place of birth",
+            1003
+          ],
+          [
+            "publication date",
+            939
+          ]
+        ]
+      },
+      "level2": {
+        "relationships": 284053,
+        "external_id_pct": 24.37,
+        "literal_value_pct": 39.49,
+        "top_properties": [
+          [
+            "Freebase ID",
+            6405
+          ],
+          [
+            "genre",
+            4177
+          ],
+          [
+            "part of",
+            3194
+          ],
+          [
+            "topic's main category",
+            3082
+          ],
+          [
+            "subclass of",
+            2994
+          ],
+          [
+            "instance of",
+            2880
+          ],
+          [
+            "cast member",
+            2709
+          ],
+          [
+            "image",
+            2508
+          ],
+          [
+            "official website",
+            2440
+          ],
+          [
+            "publication date",
+            2431
+          ]
+        ]
+      },
+      "level3": {
+        "relationships": 397012,
+        "external_id_pct": 15.42,
+        "literal_value_pct": 28.65,
+        "top_properties": [
+          [
+            "occupation",
+            12349
+          ],
+          [
+            "Freebase ID",
+            7846
+          ],
+          [
+            "genre",
+            7246
+          ],
+          [
+            "subclass of",
+            6182
+          ],
+          [
+            "topic's main category",
+            6104
+          ],
+          [
+            "cast member",
+            5295
+          ],
+          [
+            "instance of",
+            5257
+          ],
+          [
+            "depicts",
+            5113
+          ],
+          [
+            "has part(s)",
+            5094
+          ],
+          [
+            "different from",
+            4946
+          ]
+        ]
+      }
+    },
+    "median_size_by_link_verdict": {
+      "likely_incorrect": {
+        "l1_entities": 5.0,
+        "l2_entities": 14.0,
+        "nodes": 166.0
+      },
+      "plausible": {
+        "l1_entities": 6.0,
+        "l2_entities": 16.0,
+        "nodes": 189.0
+      },
+      "suspicious": {
+        "l1_entities": 3.0,
+        "l2_entities": 9.0,
+        "nodes": 108.0
+      }
+    }
+  },
+  "pruning": {
+    "graphs_sampled": 5000,
+    "nodes_median": 336.0,
+    "nodes_p95": 741.0500000000002,
+    "main_entities_surviving_pruning_pct_mean": 85.55,
+    "literal_nodes_in_pruned_graph_pct_mean": 0.46,
+    "interaction_node_kept_pct": 1.24
+  }
+}

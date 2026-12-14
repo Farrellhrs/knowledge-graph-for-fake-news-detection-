@@ -1,0 +1,93 @@
+{
+  "label_by_source": [
+    {
+      "source": "gossipcop",
+      "n": 20615,
+      "fake_share": 0.2315
+    }
+  ],
+  "label_by_language": [
+    {
+      "language": "en",
+      "n": 20615,
+      "fake_share": 0.2315
+    }
+  ],
+  "cramers_v_source_label": NaN,
+  "cramers_v_language_label": NaN,
+  "share_articles_from_single_label_sources": 0.0,
+  "indonesian_label_fully_determined_by_source": false,
+  "shallow_baselines": [
+    {
+      "features": "majority class",
+      "f1_fake": 0.0,
+      "macro_f1": 0.4344,
+      "f1_fake_id": NaN,
+      "f1_fake_ms": NaN
+    },
+    {
+      "features": "language only",
+      "f1_fake": 0.0,
+      "macro_f1": 0.4344,
+      "f1_fake_id": NaN,
+      "f1_fake_ms": NaN
+    },
+    {
+      "features": "length / format features",
+      "f1_fake": 0.0,
+      "macro_f1": 0.4344,
+      "f1_fake_id": NaN,
+      "f1_fake_ms": NaN
+    },
+    {
+      "features": "TF-IDF word 1-2 grams",
+      "f1_fake": 0.5741,
+      "macro_f1": 0.7403,
+      "f1_fake_id": NaN,
+      "f1_fake_ms": NaN
+    },
+    {
+      "features": "TF-IDF char 2-5 grams",
+      "f1_fake": 0.5791,
+      "macro_f1": 0.7431,
+      "f1_fake_id": NaN,
+      "f1_fake_ms": NaN
+    }
+  ],
+  "top_fake_cues": [
+    "report",
+    "brad",
+    "caitlyn",
+    "jenner",
+    "pitt",
+    "brad pitt",
+    "angelina",
+    "jennifer",
+    "justin",
+    "beyonce",
+    "caitlyn jenner",
+    "trump",
+    "dating",
+    "rihanna",
+    "pattinson"
+  ],
+  "top_real_cues": [
+    "season",
+    "best",
+    "how",
+    "awards",
+    "shares",
+    "the",
+    "2018",
+    "you",
+    "reveals",
+    "this",
+    "says",
+    "birthday",
+    "and",
+    "beauty",
+    "bachelor"
+  ],
+  "test_articles_with_normalised_duplicate_in_train": 0,
+  "test_duplicate_share": 0.0
+}

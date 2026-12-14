@@ -1,0 +1,401 @@
+{
+  "ner": {
+    "all": {
+      "articles": 21151,
+      "raw_spans": 57624,
+      "kept_mentions": 51187,
+      "dropped_low_score": 887,
+      "dropped_short": 5550,
+      "subword_fragments_kept_pct": 7.37,
+      "kept_per_article_mean": 2.42,
+      "kept_per_article_median": 2.0,
+      "articles_without_kept_mention_pct": 2.78,
+      "non_entity_type_kept_pct": 0.0,
+      "type_distribution_pct": {
+        "PER": 51.56,
+        "LOC": 19.8,
+        "ORG": 14.51,
+        "MISC": 14.13
+      }
+    },
+    "en": {
+      "articles": 21151,
+      "raw_spans": 57624,
+      "kept_mentions": 51187,
+      "dropped_low_score": 887,
+      "dropped_short": 5550,
+      "subword_fragments_kept_pct": 7.37,
+      "kept_per_article_mean": 2.42,
+      "kept_per_article_median": 2.0,
+      "articles_without_kept_mention_pct": 2.78,
+      "non_entity_type_kept_pct": 0.0,
+      "type_distribution_pct": {
+        "PER": 51.56,
+        "LOC": 19.8,
+        "ORG": 14.51,
+        "MISC": 14.13
+      }
+    },
+    "token_truncated_articles": 0,
+    "kept_unique_mentions": 10967
+  },
+  "normalization": {
+    "llm_model": "qwen2.5-72b-instruct-awq",
+    "unique_mentions": 10967,
+    "changed_by_llm": 3590,
+    "changed_by_llm_pct": 32.73,
+    "llm_omitted_mention": 10,
+    "mention_level": {
+      "rows": 49879,
+      "has_candidate_raw_pct": 91.44,
+      "has_candidate_normalized_pct": 94.92,
+      "normalization_rescued_link": 1973,
+      "normalization_lost_link": 235,
+      "same_qid_pct_when_both_linked": 91.73,
+      "changed_mentions": 14003,
+      "changed_mentions_qid_changed": 5725
+    }
+  },
+  "linking": {
+    "all": {
+      "entities_after_normalization": 49879,
+      "status_pct": {
+        "linked": 94.72,
+        "no_match": 5.08,
+        "duplicate_qid": 0.2
+      },
+      "status_counts": {
+        "linked": 47247,
+        "no_match": 2534,
+        "duplicate_qid": 98
+      },
+      "failed_to_map_pct": 5.08,
+      "request_failed": 0,
+      "linked_per_article_mean": 2.23,
+      "articles_with_graph_pct": 95.83,
+      "articles_with_graph": 20268,
+      "link_rate_by_type_pct": {
+        "LOC": 99.21,
+        "MISC": 95.51,
+        "ORG": 87.86,
+        "PER": 94.76
+      },
+      "idlang_search_has_candidate_pct": null,
+      "en_vs_id_same_top1_pct": null,
+      "plausibility_pct": {
+        "plausible": 70.71,
+        "likely_incorrect": 15.68,
+        "suspicious": 13.61
+      },
+      "flags_pct": {
+        "invalid_target": 0.09,
+        "non_entity_type": 0.0,
+        "type_mismatch": 24.57,
+        "lexical_mismatch": 20.32
+      },
+      "linked_items_with_id_label_pct": 51.0,
+      "linked_items_with_ms_label_pct": 41.0,
+      "plausibility_by_type_pct": {
+        "LOC": {
+          "plausible": 70.56,
+          "likely_incorrect": 21.84,
+          "suspicious": 7.6
+        },
+        "MISC": {
+          "plausible": 69.55,
+          "suspicious": 30.38,
+          "likely_incorrect": 0.08
+        },
+        "ORG": {
+          "plausible": 58.33,
+          "likely_incorrect": 22.27,
+          "suspicious": 19.39
+        },
+        "PER": {
+          "plausible": 74.29,
+          "likely_incorrect": 15.72,
+          "suspicious": 10.0
+        }
+      }
+    },
+    "en": {
+      "entities_after_normalization": 49879,
+      "status_pct": {
+        "linked": 94.72,
+        "no_match": 5.08,
+        "duplicate_qid": 0.2
+      },
+      "status_counts": {
+        "linked": 47247,
+        "no_match": 2534,
+        "duplicate_qid": 98
+      },
+      "failed_to_map_pct": 5.08,
+      "request_failed": 0,
+      "linked_per_article_mean": 2.23,
+      "articles_with_graph_pct": 95.83,
+      "articles_with_graph": 20268,
+      "link_rate_by_type_pct": {
+        "LOC": 99.21,
+        "MISC": 95.51,
+        "ORG": 87.86,
+        "PER": 94.76
+      },
+      "idlang_search_has_candidate_pct": null,
+      "en_vs_id_same_top1_pct": null,
+      "plausibility_pct": {
+        "plausible": 70.71,
+        "likely_incorrect": 15.68,
+        "suspicious": 13.61
+      },
+      "flags_pct": {
+        "invalid_target": 0.09,
+        "non_entity_type": 0.0,
+        "type_mismatch": 24.57,
+        "lexical_mismatch": 20.32
+      },
+      "linked_items_with_id_label_pct": 51.0,
+      "linked_items_with_ms_label_pct": 41.0,
+      "plausibility_by_type_pct": {
+        "LOC": {
+          "plausible": 70.56,
+          "likely_incorrect": 21.84,
+          "suspicious": 7.6
+        },
+        "MISC": {
+          "plausible": 69.55,
+          "suspicious": 30.38,
+          "likely_incorrect": 0.08
+        },
+        "ORG": {
+          "plausible": 58.33,
+          "likely_incorrect": 22.27,
+          "suspicious": 19.39
+        },
+        "PER": {
+          "plausible": 74.29,
+          "likely_incorrect": 15.72,
+          "suspicious": 10.0
+        }
+      }
+    }
+  },
+  "neighbourhood": {
+    "unique_main_entities": 7804,
+    "level1_entities": {
+      "count": 7804.0,
+      "mean": 6.09,
+      "std": 3.75,
+      "min": 0.0,
+      "25%": 3.0,
+      "50%": 6.0,
+      "75%": 9.0,
+      "95%": 12.0,
+      "max": 19.0
+    },
+    "level2_entities": {
+      "count": 7804.0,
+      "mean": 15.54,
+      "std": 10.63,
+      "min": 0.0,
+      "25%": 7.0,
+      "50%": 14.0,
+      "75%": 22.0,
+      "95%": 35.0,
+      "max": 79.0
+    },
+    "level3_entities": {
+      "count": 7804.0,
+      "mean": 25.3,
+      "std": 13.38,
+      "min": 0.0,
+      "25%": 14.0,
+      "50%": 26.0,
+      "75%": 36.0,
+      "95%": 46.0,
+      "max": 63.0
+    },
+    "subgraph_nodes": {
+      "count": 7804.0,
+      "mean": 176.19,
+      "std": 92.9,
+      "min": 1.0,
+      "25%": 94.0,
+      "50%": 182.0,
+      "75%": 250.0,
+      "95%": 316.0,
+      "max": 510.0
+    },
+    "empty_level1_pct": 1.23,
+    "basic_fallback_pct": 0.06,
+    "subgraphs_with_fetch_failure_pct": 0.27,
+    "relationship_noise_by_level": {
+      "level1": {
+        "relationships": 110802,
+        "external_id_pct": 38.74,
+        "literal_value_pct": 54.12,
+        "top_properties": [
+          [
+            "occupation",
+            2783
+          ],
+          [
+            "sex or gender",
+            2765
+          ],
+          [
+            "Freebase ID",
+            2611
+          ],
+          [
+            "educated at",
+            2011
+          ],
+          [
+            "given name",
+            1832
+          ],
+          [
+            "P569",
+            1815
+          ],
+          [
+            "country of citizenship",
+            1658
+          ],
+          [
+            "languages spoken, written or signed",
+            1549
+          ],
+          [
+            "official website",
+            1481
+          ],
+          [
+            "image",
+            1394
+          ]
+        ]
+      },
+      "level2": {
+        "relationships": 250934,
+        "external_id_pct": 21.9,
+        "literal_value_pct": 38.5,
+        "top_properties": [
+          [
+            "Freebase ID",
+            6185
+          ],
+          [
+            "occupation",
+            4372
+          ],
+          [
+            "topic's main category",
+            3846
+          ],
+          [
+            "located in the administrative territorial entity",
+            3123
+          ],
+          [
+            "part of",
+            2993
+          ],
+          [
+            "position held",
+            2930
+          ],
+          [
+            "depicts",
+            2877
+          ],
+          [
+            "image",
+            2775
+          ],
+          [
+            "official website",
+            2681
+          ],
+          [
+            "member of",
+            2566
+          ]
+        ]
+      },
+      "level3": {
+        "relationships": 380979,
+        "external_id_pct": 14.38,
+        "literal_value_pct": 28.48,
+        "top_properties": [
+          [
+            "occupation",
+            15460
+          ],
+          [
+            "Freebase ID",
+            8858
+          ],
+          [
+            "topic's main category",
+            7060
+          ],
+          [
+            "part of",
+            5739
+          ],
+          [
+            "educated at",
+            5330
+          ],
+          [
+            "depicts",
+            5268
+          ],
+          [
+            "different from",
+            5142
+          ],
+          [
+            "located in the administrative territorial entity",
+            5121
+          ],
+          [
+            "instance of",
+            5062
+          ],
+          [
+            "family name",
+            4997
+          ]
+        ]
+      }
+    },
+    "median_size_by_link_verdict": {
+      "likely_incorrect": {
+        "l1_entities": 5.0,
+        "l2_entities": 13.0,
+        "nodes": 174.0
+      },
+      "plausible": {
+        "l1_entities": 6.0,
+        "l2_entities": 14.0,
+        "nodes": 174.0
+      },
+      "suspicious": {
+        "l1_entities": 4.0,
+        "l2_entities": 10.0,
+        "nodes": 128.0
+      }
+    }
+  },
+  "pruning": {
+    "graphs_sampled": 5000,
+    "nodes_median": 353.0,
+    "nodes_p95": 811.0500000000002,
+    "main_entities_surviving_pruning_pct_mean": 84.7,
+    "literal_nodes_in_pruned_graph_pct_mean": 0.39,
+    "interaction_node_kept_pct": 1.46
+  }
+}

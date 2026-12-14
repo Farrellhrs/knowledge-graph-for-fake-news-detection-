@@ -1,0 +1,1310 @@
+{
+ "indomalay": {
+  "full": {
+   "n_seeds": 10,
+   "mean": 0.9277088936461502,
+   "KAPALM": {
+    "mean_diff": 0.028457665517917886,
+    "primary_ci95": [
+     0.021168320763897335,
+     0.0359661346545889
+    ],
+    "primary_p": 0.0,
+    "a_better_seeds": 10
+   },
+   "Text only": {
+    "mean_diff": 0.0261448667670524,
+    "primary_ci95": [
+     0.018751082144856455,
+     0.03397216850242997
+    ],
+    "primary_p": 0.0,
+    "a_better_seeds": 10
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.028904637501726893,
+    "primary_ci95": [
+     0.02154888830296174,
+     0.036465012495306315
+    ],
+    "primary_p": 0.0,
+    "a_better_seeds": 10
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": 0.009230501324239037,
+    "primary_ci95": [
+     0.003536712279909268,
+     0.015163506187284188
+    ],
+    "primary_p": 0.0032,
+    "a_better_seeds": 10,
+    "n_articles": 5613,
+    "test": "paired",
+    "p_holm": 0.0032
+   },
+   "IndoBERT": {
+    "mean_diff": 0.012231597559883723,
+    "primary_ci95": [
+     0.005579085046637809,
+     0.018902036441096733
+    ],
+    "primary_p": 0.0002,
+    "a_better_seeds": 10,
+    "n_articles": 5613,
+    "test": "paired",
+    "p_holm": 0.0004
+   },
+   "RoBERTa": {
+    "mean_diff": 0.03541486176642088,
+    "primary_ci95": [
+     0.027916366872560362,
+     0.04304508807743452
+    ],
+    "primary_p": 0.0,
+    "a_better_seeds": 10,
+    "n_articles": 5613,
+    "test": "paired",
+    "p_holm": 0.0
+   },
+   "DeBERTa-v3": {
+    "mean_diff": 0.02701059596622969,
+    "primary_ci95": [
+     0.019805389837535523,
+     0.03444381826125818
+    ],
+    "primary_p": 0.0,
+    "a_better_seeds": 10,
+    "n_articles": 5613,
+    "test": "paired",
+    "p_holm": 0.0
+   }
+  },
+  "k2": {
+   "n_seeds": 9,
+   "mean": 0.42853458542344336,
+   "KAPALM": {
+    "mean_diff": 0.1679368977977615,
+    "primary_ci95": [
+     0.0534188270406159,
+     0.2824549685549071
+    ],
+    "primary_p": 0.009617729894185512,
+    "a_better_seeds": 9
+   },
+   "Text only": {
+    "mean_diff": 0.040619633083784044,
+    "primary_ci95": [
+     -0.09304789290047977,
+     0.17428715906804787
+    ],
+    "primary_p": 0.5033205360172026,
+    "a_better_seeds": 4
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.15486600723612487,
+    "primary_ci95": [
+     0.05513310041721747,
+     0.25459891405503227
+    ],
+    "primary_p": 0.007180112774009285,
+    "a_better_seeds": 9
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": 0.19348065177223284,
+    "primary_ci95": [
+     -0.024960036411390468,
+     0.4119213399558561
+    ],
+    "primary_p": 0.07537965591592521,
+    "a_better_seeds": 5,
+    "n_articles": 56116,
+    "test": "paired",
+    "p_holm": 0.30151862366370086
+   },
+   "IndoBERT": {
+    "mean_diff": 0.060304491515215775,
+    "primary_ci95": [
+     -0.04765301272484411,
+     0.16826199575527567
+    ],
+    "primary_p": 0.23370948055380145,
+    "a_better_seeds": 5,
+    "n_articles": 56116,
+    "test": "paired",
+    "p_holm": 0.6943437652808466
+   },
+   "RoBERTa": {
+    "mean_diff": 0.1050268713786676,
+    "primary_ci95": [
+     -0.1155481626268713,
+     0.3256019053842065
+    ],
+    "primary_p": 0.30414742051209914,
+    "a_better_seeds": 4,
+    "n_articles": 56116,
+    "test": "paired",
+    "p_holm": 0.6943437652808466
+   },
+   "DeBERTa-v3": {
+    "mean_diff": 0.1269688869698877,
+    "primary_ci95": [
+     -0.09912809086987576,
+     0.3530658648096512
+    ],
+    "primary_p": 0.23144792176028223,
+    "a_better_seeds": 5,
+    "n_articles": 56116,
+    "test": "paired",
+    "p_holm": 0.6943437652808466
+   }
+  },
+  "k4": {
+   "n_seeds": 10,
+   "mean": 0.4472114241773304,
+   "KAPALM": {
+    "mean_diff": 0.16144671036842492,
+    "primary_ci95": [
+     0.09392866577256179,
+     0.22896475496428806
+    ],
+    "primary_p": 0.0004278363447018501,
+    "a_better_seeds": 10
+   },
+   "Text only": {
+    "mean_diff": 0.04540551744156797,
+    "primary_ci95": [
+     -0.07314513954258485,
+     0.1639561744257208
+    ],
+    "primary_p": 0.4087646874495974,
+    "a_better_seeds": 7
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.15499433942655297,
+    "primary_ci95": [
+     0.0877010331002893,
+     0.22228764575281662
+    ],
+    "primary_p": 0.0005563150552714422,
+    "a_better_seeds": 10
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": 0.21217963956436173,
+    "primary_ci95": [
+     0.01817156460480246,
+     0.406187714523921
+    ],
+    "primary_p": 0.035335296527630074,
+    "a_better_seeds": 7,
+    "n_articles": 56108,
+    "test": "paired",
+    "p_holm": 0.1413411861105203
+   },
+   "IndoBERT": {
+    "mean_diff": 0.0880238405840463,
+    "primary_ci95": [
+     -0.040361558677716264,
+     0.21640923984580887
+    ],
+    "primary_p": 0.1553188578540551,
+    "a_better_seeds": 9,
+    "n_articles": 56108,
+    "test": "paired",
+    "p_holm": 0.46595657356216535
+   },
+   "RoBERTa": {
+    "mean_diff": 0.12611515060391915,
+    "primary_ci95": [
+     -0.0823370734202804,
+     0.3345673746281187
+    ],
+    "primary_p": 0.20430494208740457,
+    "a_better_seeds": 5,
+    "n_articles": 56108,
+    "test": "paired",
+    "p_holm": 0.46595657356216535
+   },
+   "DeBERTa-v3": {
+    "mean_diff": 0.1317867992722439,
+    "primary_ci95": [
+     -0.07295036501361754,
+     0.3365239635581053
+    ],
+    "primary_p": 0.17933957455232014,
+    "a_better_seeds": 5,
+    "n_articles": 56108,
+    "test": "paired",
+    "p_holm": 0.46595657356216535
+   }
+  },
+  "k8": {
+   "n_seeds": 10,
+   "mean": 0.4703874008072494,
+   "KAPALM": {
+    "mean_diff": 0.17545819043611227,
+    "primary_ci95": [
+     0.067621849570224,
+     0.28329453130200055
+    ],
+    "primary_p": 0.0050699058288648175,
+    "a_better_seeds": 8
+   },
+   "Text only": {
+    "mean_diff": 0.05534759071306326,
+    "primary_ci95": [
+     -0.0346227418733413,
+     0.14531792329946783
+    ],
+    "primary_p": 0.1974685288606857,
+    "a_better_seeds": 6
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.16653259492911182,
+    "primary_ci95": [
+     0.062427827458520435,
+     0.2706373623997032
+    ],
+    "primary_p": 0.005583140902764369,
+    "a_better_seeds": 8
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": 0.2411562453381221,
+    "primary_ci95": [
+     0.0563323507739123,
+     0.4259801399023319
+    ],
+    "primary_p": 0.01617779820201552,
+    "a_better_seeds": 6,
+    "n_articles": 56092,
+    "test": "paired",
+    "p_holm": 0.06471119280806208
+   },
+   "IndoBERT": {
+    "mean_diff": 0.04547090276193332,
+    "primary_ci95": [
+     -0.03382822354355677,
+     0.1247700290674234
+    ],
+    "primary_p": 0.22684576606966328,
+    "a_better_seeds": 6,
+    "n_articles": 56092,
+    "test": "paired",
+    "p_holm": 0.356738855332946
+   },
+   "RoBERTa": {
+    "mean_diff": 0.12936025177163063,
+    "primary_ci95": [
+     -0.07111035057019657,
+     0.3298308541134578
+    ],
+    "primary_p": 0.178369427666473,
+    "a_better_seeds": 4,
+    "n_articles": 56092,
+    "test": "paired",
+    "p_holm": 0.356738855332946
+   },
+   "DeBERTa-v3": {
+    "mean_diff": 0.15405330069418224,
+    "primary_ci95": [
+     -0.03014186415628936,
+     0.3382484655446538
+    ],
+    "primary_p": 0.0910483910592055,
+    "a_better_seeds": 5,
+    "n_articles": 56092,
+    "test": "paired",
+    "p_holm": 0.2731451731776165
+   }
+  },
+  "k16": {
+   "n_seeds": 10,
+   "mean": 0.5277438953649853,
+   "KAPALM": {
+    "mean_diff": 0.15977993682070543,
+    "primary_ci95": [
+     0.08161377363139106,
+     0.2379461000100198
+    ],
+    "primary_p": 0.0012470896895194514,
+    "a_better_seeds": 10
+   },
+   "Text only": {
+    "mean_diff": 0.10481765701934867,
+    "primary_ci95": [
+     0.026665219766339315,
+     0.18297009427235802
+    ],
+    "primary_p": 0.014154858353121937,
+    "a_better_seeds": 10
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.16127335108503926,
+    "primary_ci95": [
+     0.08195585104062074,
+     0.24059085112945777
+    ],
+    "primary_p": 0.001291330932474153,
+    "a_better_seeds": 10
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": 0.25761457284068273,
+    "primary_ci95": [
+     0.09953997754440766,
+     0.4156891681369578
+    ],
+    "primary_p": 0.005023453480964284,
+    "a_better_seeds": 9,
+    "n_articles": 56060,
+    "test": "paired",
+    "p_holm": 0.020093813923857135
+   },
+   "IndoBERT": {
+    "mean_diff": 0.06024016796876883,
+    "primary_ci95": [
+     -0.005808984738592475,
+     0.12628932067613013
+    ],
+    "primary_p": 0.06912090155921467,
+    "a_better_seeds": 7,
+    "n_articles": 56060,
+    "test": "paired",
+    "p_holm": 0.13824180311842935
+   },
+   "RoBERTa": {
+    "mean_diff": 0.13683856642484532,
+    "primary_ci95": [
+     -0.01465714358161252,
+     0.28833427643130316
+    ],
+    "primary_p": 0.07138382175967177,
+    "a_better_seeds": 8,
+    "n_articles": 56060,
+    "test": "paired",
+    "p_holm": 0.13824180311842935
+   },
+   "DeBERTa-v3": {
+    "mean_diff": 0.19971154726571744,
+    "primary_ci95": [
+     0.03937728060014942,
+     0.36004581393128543
+    ],
+    "primary_p": 0.02012139984162625,
+    "a_better_seeds": 9,
+    "n_articles": 56060,
+    "test": "paired",
+    "p_holm": 0.060364199524878745
+   }
+  },
+  "k100": {
+   "n_seeds": 10,
+   "mean": 0.6782540302632222,
+   "KAPALM": {
+    "mean_diff": 0.07753516810101738,
+    "primary_ci95": [
+     0.05919675560002765,
+     0.0958735806020071
+    ],
+    "primary_p": 5.177272609020046e-06,
+    "a_better_seeds": 10
+   },
+   "Text only": {
+    "mean_diff": 0.07292710687088425,
+    "primary_ci95": [
+     0.05384245116980742,
+     0.09201176257196107
+    ],
+    "primary_p": 1.1860670523927887e-05,
+    "a_better_seeds": 10
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.07831780235393469,
+    "primary_ci95": [
+     0.05722530446855523,
+     0.09941030023931416
+    ],
+    "primary_p": 1.4965286867353683e-05,
+    "a_better_seeds": 10
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": 0.1722157808794958,
+    "primary_ci95": [
+     0.05613097717766148,
+     0.2883005845813301
+    ],
+    "primary_p": 0.008442812626568399,
+    "a_better_seeds": 10,
+    "n_articles": 55724,
+    "test": "paired",
+    "p_holm": 0.016885625253136798
+   },
+   "IndoBERT": {
+    "mean_diff": 0.006773881819795857,
+    "primary_ci95": [
+     -0.020455942216479776,
+     0.03400370585607149
+    ],
+    "primary_p": 0.5873472088642872,
+    "a_better_seeds": 6,
+    "n_articles": 55724,
+    "test": "paired",
+    "p_holm": 0.5873472088642872
+   },
+   "RoBERTa": {
+    "mean_diff": 0.16518475502024546,
+    "primary_ci95": [
+     0.13858176508401923,
+     0.1917877449564717
+    ],
+    "primary_p": 1.993128319270028e-07,
+    "a_better_seeds": 10,
+    "n_articles": 55724,
+    "test": "paired",
+    "p_holm": 7.972513277080112e-07
+   },
+   "DeBERTa-v3": {
+    "mean_diff": 0.09294595532069429,
+    "primary_ci95": [
+     0.05435921263525171,
+     0.13153269800613687
+    ],
+    "primary_p": 0.00040620590781882785,
+    "a_better_seeds": 10,
+    "n_articles": 55724,
+    "test": "paired",
+    "p_holm": 0.0012186177234564835
+   }
+  }
+ },
+ "politifact": {
+  "full": {
+   "n_seeds": 10,
+   "mean": 0.7591389731663571,
+   "KAPALM": {
+    "mean_diff": 0.006264517617872278,
+    "primary_ci95": [
+     -0.0071284896234208575,
+     0.019526007687790923
+    ],
+    "primary_p": 0.36,
+    "a_better_seeds": 8
+   },
+   "Text only": {
+    "mean_diff": 0.010466748459726893,
+    "primary_ci95": [
+     -0.003570251321503831,
+     0.023755132838811425
+    ],
+    "primary_p": 0.1466,
+    "a_better_seeds": 8
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.007436250511081333,
+    "primary_ci95": [
+     -0.006096382090556622,
+     0.02051273508509257
+    ],
+    "primary_p": 0.2752,
+    "a_better_seeds": 8
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": 0.04343833403724577,
+    "primary_ci95": [
+     0.028349526202994586,
+     0.05831715811415125
+    ],
+    "primary_p": 0.0,
+    "a_better_seeds": 10,
+    "n_articles": 2038,
+    "test": "paired",
+    "p_holm": 0.0
+   },
+   "IndoBERT": {
+    "mean_diff": 0.042526497769317294,
+    "primary_ci95": [
+     0.027329139631376842,
+     0.05733243516091785
+    ],
+    "primary_p": 0.0,
+    "a_better_seeds": 10,
+    "n_articles": 2038,
+    "test": "paired",
+    "p_holm": 0.0
+   },
+   "RoBERTa": {
+    "mean_diff": 0.026904214008066973,
+    "primary_ci95": [
+     0.011664395837222997,
+     0.04206415122640173
+    ],
+    "primary_p": 0.0012,
+    "a_better_seeds": 10,
+    "n_articles": 2038,
+    "test": "paired",
+    "p_holm": 0.0012
+   },
+   "DeBERTa-v3": {
+    "mean_diff": 0.03504485551412674,
+    "primary_ci95": [
+     0.018883582377427953,
+     0.051041729001463
+    ],
+    "primary_p": 0.0002,
+    "a_better_seeds": 10,
+    "n_articles": 2038,
+    "test": "paired",
+    "p_holm": 0.0004
+   }
+  },
+  "k2": {
+   "n_seeds": 10,
+   "mean": 0.6175649091879432,
+   "KAPALM": {
+    "mean_diff": 0.34889253166898376,
+    "primary_ci95": [
+     0.1664863382344147,
+     0.5312987251035528
+    ],
+    "primary_p": 0.0019138136092573242,
+    "a_better_seeds": 9
+   },
+   "Text only": {
+    "mean_diff": 0.07510229703687056,
+    "primary_ci95": [
+     -0.1190787929626715,
+     0.26928338703641264
+    ],
+    "primary_p": 0.40436023285790845,
+    "a_better_seeds": 4
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.3159078484856713,
+    "primary_ci95": [
+     0.14933141205536943,
+     0.4824842849159732
+    ],
+    "primary_p": 0.002019711074328218,
+    "a_better_seeds": 9
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": 0.06138003140856667,
+    "primary_ci95": [
+     -0.03949569669415756,
+     0.1622557595112909
+    ],
+    "primary_p": 0.20195349042961344,
+    "a_better_seeds": 6,
+    "n_articles": 21134,
+    "test": "paired",
+    "p_holm": 0.6058604712888404
+   },
+   "IndoBERT": {
+    "mean_diff": 0.07416242679081783,
+    "primary_ci95": [
+     0.008307978667910679,
+     0.140016874913725
+    ],
+    "primary_p": 0.03132072951896632,
+    "a_better_seeds": 8,
+    "n_articles": 21134,
+    "test": "paired",
+    "p_holm": 0.12528291807586528
+   },
+   "RoBERTa": {
+    "mean_diff": 0.04125287877526863,
+    "primary_ci95": [
+     -0.13705430317001469,
+     0.21956006072055193
+    ],
+    "primary_p": 0.6133579412462965,
+    "a_better_seeds": 2,
+    "n_articles": 21134,
+    "test": "paired",
+    "p_holm": 0.6133579412462965
+   },
+   "DeBERTa-v3": {
+    "mean_diff": 0.12319134248784473,
+    "primary_ci95": [
+     -0.0970829989166339,
+     0.34346568389232335
+    ],
+    "primary_p": 0.2375937147538544,
+    "a_better_seeds": 4,
+    "n_articles": 21134,
+    "test": "paired",
+    "p_holm": 0.6058604712888404
+   }
+  },
+  "k4": {
+   "n_seeds": 10,
+   "mean": 0.6240082474949221,
+   "KAPALM": {
+    "mean_diff": 0.3490715648174915,
+    "primary_ci95": [
+     0.18670129548785422,
+     0.5114418341471288
+    ],
+    "primary_p": 0.0008917528250966067,
+    "a_better_seeds": 9
+   },
+   "Text only": {
+    "mean_diff": 0.036703549513077326,
+    "primary_ci95": [
+     -0.156091171050444,
+     0.22949827007659868
+    ],
+    "primary_p": 0.6768445011618313,
+    "a_better_seeds": 3
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.3251647222802746,
+    "primary_ci95": [
+     0.16944579984894806,
+     0.48088364471160117
+    ],
+    "primary_p": 0.001083400284678064,
+    "a_better_seeds": 9
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": 0.03193905057673881,
+    "primary_ci95": [
+     -0.11765293253241685,
+     0.1815310336858945
+    ],
+    "primary_p": 0.6406359789582251,
+    "a_better_seeds": 7,
+    "n_articles": 21118,
+    "test": "paired",
+    "p_holm": 1.0
+   },
+   "IndoBERT": {
+    "mean_diff": 0.03294274816898199,
+    "primary_ci95": [
+     -0.08897118713843194,
+     0.15485668347639592
+    ],
+    "primary_p": 0.556146714418354,
+    "a_better_seeds": 7,
+    "n_articles": 21118,
+    "test": "paired",
+    "p_holm": 1.0
+   },
+   "RoBERTa": {
+    "mean_diff": 0.024071410412878295,
+    "primary_ci95": [
+     -0.13514830840766665,
+     0.18329112923342325
+    ],
+    "primary_p": 0.7402006271134307,
+    "a_better_seeds": 5,
+    "n_articles": 21118,
+    "test": "paired",
+    "p_holm": 1.0
+   },
+   "DeBERTa-v3": {
+    "mean_diff": 0.00028357378840098145,
+    "primary_ci95": [
+     -0.16328461992061769,
+     0.16385176749741967
+    ],
+    "primary_p": 0.9969563861051087,
+    "a_better_seeds": 4,
+    "n_articles": 21118,
+    "test": "paired",
+    "p_holm": 1.0
+   }
+  },
+  "k8": {
+   "n_seeds": 10,
+   "mean": 0.6799185355051334,
+   "KAPALM": {
+    "mean_diff": 0.2522131945507001,
+    "primary_ci95": [
+     0.07258378866716975,
+     0.4318426004342305
+    ],
+    "primary_p": 0.011252579812788939,
+    "a_better_seeds": 8
+   },
+   "Text only": {
+    "mean_diff": 0.08851775839425813,
+    "primary_ci95": [
+     -0.0676996322344735,
+     0.24473514902298976
+    ],
+    "primary_p": 0.23194368836841456,
+    "a_better_seeds": 5
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.27703007832277876,
+    "primary_ci95": [
+     0.08108178902797503,
+     0.4729783676175825
+    ],
+    "primary_p": 0.010862301951672225,
+    "a_better_seeds": 8
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": 0.06283912252161725,
+    "primary_ci95": [
+     -0.020215382579214472,
+     0.14589362762244895
+    ],
+    "primary_p": 0.1211385606067461,
+    "a_better_seeds": 7,
+    "n_articles": 21086,
+    "test": "paired",
+    "p_holm": 0.3406442034607219
+   },
+   "IndoBERT": {
+    "mean_diff": 0.1154288586642824,
+    "primary_ci95": [
+     0.041095338027470646,
+     0.18976237930109416
+    ],
+    "primary_p": 0.006589640236137926,
+    "a_better_seeds": 10,
+    "n_articles": 21086,
+    "test": "paired",
+    "p_holm": 0.026358560944551704
+   },
+   "RoBERTa": {
+    "mean_diff": 0.03994237949420633,
+    "primary_ci95": [
+     -0.011608057218018324,
+     0.09149281620643099
+    ],
+    "primary_p": 0.11354806782024063,
+    "a_better_seeds": 6,
+    "n_articles": 21086,
+    "test": "paired",
+    "p_holm": 0.3406442034607219
+   },
+   "DeBERTa-v3": {
+    "mean_diff": 0.008343294860577045,
+    "primary_ci95": [
+     -0.03274520830902218,
+     0.04943179803017628
+    ],
+    "primary_p": 0.6568789256045863,
+    "a_better_seeds": 5,
+    "n_articles": 21086,
+    "test": "paired",
+    "p_holm": 0.6568789256045863
+   }
+  },
+  "k16": {
+   "n_seeds": 10,
+   "mean": 0.6493016202340824,
+   "KAPALM": {
+    "mean_diff": 0.15987442215655545,
+    "primary_ci95": [
+     -0.04624414415715705,
+     0.36599298847026795
+    ],
+    "primary_p": 0.1132163277246619,
+    "a_better_seeds": 5
+   },
+   "Text only": {
+    "mean_diff": 0.06407926353444329,
+    "primary_ci95": [
+     -0.10063328233376864,
+     0.22879180940265523
+    ],
+    "primary_p": 0.40171349958187574,
+    "a_better_seeds": 5
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.22373024799412627,
+    "primary_ci95": [
+     0.028842552394038073,
+     0.41861794359421445
+    ],
+    "primary_p": 0.028882497568683642,
+    "a_better_seeds": 6
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": -0.03743706019010947,
+    "primary_ci95": [
+     -0.06585458749319474,
+     -0.009019532887024204
+    ],
+    "primary_p": 0.015445803963181636,
+    "a_better_seeds": 1,
+    "n_articles": 21022,
+    "test": "paired",
+    "p_holm": 0.046337411889544905
+   },
+   "IndoBERT": {
+    "mean_diff": 0.06645233160041256,
+    "primary_ci95": [
+     0.019990472677591582,
+     0.11291419052323354
+    ],
+    "primary_p": 0.010232725881847555,
+    "a_better_seeds": 8,
+    "n_articles": 21022,
+    "test": "paired",
+    "p_holm": 0.04093090352739022
+   },
+   "RoBERTa": {
+    "mean_diff": -0.004560619887842699,
+    "primary_ci95": [
+     -0.06587661175779619,
+     0.056755371982110794
+    ],
+    "primary_p": 0.8701016217634122,
+    "a_better_seeds": 2,
+    "n_articles": 21022,
+    "test": "paired",
+    "p_holm": 0.8701016217634122
+   },
+   "DeBERTa-v3": {
+    "mean_diff": -0.023051408599434314,
+    "primary_ci95": [
+     -0.08158306935014424,
+     0.03548025215127561
+    ],
+    "primary_p": 0.39617398810279403,
+    "a_better_seeds": 4,
+    "n_articles": 21022,
+    "test": "paired",
+    "p_holm": 0.7923479762055881
+   }
+  },
+  "k100": {
+   "n_seeds": 10,
+   "mean": 0.7021264546303351,
+   "KAPALM": {
+    "mean_diff": 0.012066025010757143,
+    "primary_ci95": [
+     -0.005260427851726198,
+     0.029392477873240484
+    ],
+    "primary_p": 0.1496286451902737,
+    "a_better_seeds": 8
+   },
+   "Text only": {
+    "mean_diff": 0.016114650612504465,
+    "primary_ci95": [
+     0.0033147014482290543,
+     0.028914599776779876
+    ],
+    "primary_p": 0.01915249863654544,
+    "a_better_seeds": 7
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.014617374881709565,
+    "primary_ci95": [
+     -0.00668739609863913,
+     0.03592214586205826
+    ],
+    "primary_p": 0.15505793879132687,
+    "a_better_seeds": 5
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": 0.024087842189655227,
+    "primary_ci95": [
+     -0.0031348606961403742,
+     0.051310545075450825
+    ],
+    "primary_p": 0.07634870346194281,
+    "a_better_seeds": 8,
+    "n_articles": 20357,
+    "test": "paired",
+    "p_holm": 0.1739643139306282
+   },
+   "IndoBERT": {
+    "mean_diff": 0.030419354071351233,
+    "primary_ci95": [
+     0.008376590863797561,
+     0.0524621172789049
+    ],
+    "primary_p": 0.012282702741615758,
+    "a_better_seeds": 9,
+    "n_articles": 20357,
+    "test": "paired",
+    "p_holm": 0.04913081096646303
+   },
+   "RoBERTa": {
+    "mean_diff": 0.017406837604143188,
+    "primary_ci95": [
+     -0.0007281638262390186,
+     0.035541839034525395
+    ],
+    "primary_p": 0.05798810464354273,
+    "a_better_seeds": 8,
+    "n_articles": 20357,
+    "test": "paired",
+    "p_holm": 0.1739643139306282
+   },
+   "DeBERTa-v3": {
+    "mean_diff": -0.01384250509175201,
+    "primary_ci95": [
+     -0.03413876023340428,
+     0.006453750049900259
+    ],
+    "primary_p": 0.15726275570131246,
+    "a_better_seeds": 2,
+    "n_articles": 20357,
+    "test": "paired",
+    "p_holm": 0.1739643139306282
+   }
+  }
+ },
+ "gossipcop": {
+  "full": {
+   "n_seeds": 10,
+   "mean": 0.6759567435190148,
+   "KAPALM": {
+    "mean_diff": 0.04614574159760536,
+    "primary_ci95": [
+     0.017715320962077348,
+     0.07545465686402304
+    ],
+    "primary_p": 0.0018,
+    "a_better_seeds": 10
+   },
+   "Text only": {
+    "mean_diff": 0.06066514106715556,
+    "primary_ci95": [
+     0.03204709861652879,
+     0.09110737782379012
+    ],
+    "primary_p": 0.0,
+    "a_better_seeds": 10
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.057706575971738505,
+    "primary_ci95": [
+     0.028239338574518824,
+     0.08717899347971107
+    ],
+    "primary_p": 0.0002,
+    "a_better_seeds": 10
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": -0.015398914955742526,
+    "primary_ci95": null,
+    "primary_p": 0.015478859386003428,
+    "test": "welch",
+    "p_holm": 0.015478859386003428
+   },
+   "IndoBERT": {
+    "mean_diff": 0.019254310225613636,
+    "primary_ci95": null,
+    "primary_p": 0.002385988300346266,
+    "test": "welch",
+    "p_holm": 0.004771976600692532
+   },
+   "RoBERTa": {
+    "mean_diff": -0.019091089242981862,
+    "primary_ci95": null,
+    "primary_p": 0.0010704554815285838,
+    "test": "welch",
+    "p_holm": 0.0036715881783388623
+   },
+   "DeBERTa-v3": {
+    "mean_diff": -0.01959908129138288,
+    "primary_ci95": null,
+    "primary_p": 0.0009178970445847156,
+    "test": "welch",
+    "p_holm": 0.0036715881783388623
+   }
+  },
+  "k2": {
+   "n_seeds": 10,
+   "mean": 0.3319298929224596,
+   "KAPALM": {
+    "mean_diff": 0.022778870658436704,
+    "primary_ci95": [
+     -0.06626657106226948,
+     0.11182431237914288
+    ],
+    "primary_p": 0.5769937135528099,
+    "a_better_seeds": 8
+   },
+   "Text only": {
+    "mean_diff": 0.0017315950566288373,
+    "primary_ci95": [
+     -0.10862555687259424,
+     0.11208874698585193
+    ],
+    "primary_p": 0.9724597354773474,
+    "a_better_seeds": 7
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.02103934229475169,
+    "primary_ci95": [
+     -0.08416389505527355,
+     0.12624257964477692
+    ],
+    "primary_p": 0.6616857623608567,
+    "a_better_seeds": 8
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": 0.15192847270809426,
+    "primary_ci95": null,
+    "primary_p": 0.04518662626052216,
+    "test": "welch",
+    "p_holm": 0.18074650504208864
+   },
+   "IndoBERT": {
+    "mean_diff": 0.03397089861655844,
+    "primary_ci95": null,
+    "primary_p": 0.48531846537810575,
+    "test": "welch",
+    "p_holm": 0.5307799177298038
+   },
+   "RoBERTa": {
+    "mean_diff": 0.07814050837547898,
+    "primary_ci95": null,
+    "primary_p": 0.26281923768820115,
+    "test": "welch",
+    "p_holm": 0.5307799177298038
+   },
+   "DeBERTa-v3": {
+    "mean_diff": 0.09890306624882056,
+    "primary_ci95": null,
+    "primary_p": 0.17692663924326796,
+    "test": "welch",
+    "p_holm": 0.5307799177298038
+   }
+  },
+  "k4": {
+   "n_seeds": 10,
+   "mean": 0.34854801192913254,
+   "KAPALM": {
+    "mean_diff": 0.030969718939540685,
+    "primary_ci95": [
+     -0.027666182542882316,
+     0.08960562042196368
+    ],
+    "primary_p": 0.2626990837011374,
+    "a_better_seeds": 8
+   },
+   "Text only": {
+    "mean_diff": -0.007874813072452807,
+    "primary_ci95": [
+     -0.0894611879762464,
+     0.0737115618313408
+    ],
+    "primary_p": 0.8320301009320631,
+    "a_better_seeds": 8
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.030669903407127767,
+    "primary_ci95": [
+     -0.0495899963316856,
+     0.11092980314594114
+    ],
+    "primary_p": 0.40979219155548563,
+    "a_better_seeds": 8
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": 0.167590620331428,
+    "primary_ci95": null,
+    "primary_p": 0.027228434755602587,
+    "test": "welch",
+    "p_holm": 0.10891373902241035
+   },
+   "IndoBERT": {
+    "mean_diff": 0.028219933415424392,
+    "primary_ci95": null,
+    "primary_p": 0.5890096341916907,
+    "test": "welch",
+    "p_holm": 0.5890096341916907
+   },
+   "RoBERTa": {
+    "mean_diff": 0.08332273526643685,
+    "primary_ci95": null,
+    "primary_p": 0.2382495111182867,
+    "test": "welch",
+    "p_holm": 0.4764990222365734
+   },
+   "DeBERTa-v3": {
+    "mean_diff": 0.11529871543301479,
+    "primary_ci95": null,
+    "primary_p": 0.12035718236549332,
+    "test": "welch",
+    "p_holm": 0.36107154709648
+   }
+  },
+  "k8": {
+   "n_seeds": 10,
+   "mean": 0.3734144730467969,
+   "KAPALM": {
+    "mean_diff": 0.02766724091751179,
+    "primary_ci95": [
+     -0.01696075862078194,
+     0.07229524045580552
+    ],
+    "primary_p": 0.19432553204008685,
+    "a_better_seeds": 7
+   },
+   "Text only": {
+    "mean_diff": 0.02274880612956091,
+    "primary_ci95": [
+     -0.035506431661836396,
+     0.08100404392095822
+    ],
+    "primary_p": 0.4000134242590453,
+    "a_better_seeds": 8
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.023798015749696654,
+    "primary_ci95": [
+     -0.03330897289642115,
+     0.08090500439581445
+    ],
+    "primary_p": 0.3704487562757081,
+    "a_better_seeds": 6
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": 0.14373010900954197,
+    "primary_ci95": null,
+    "primary_p": 0.03791308665104281,
+    "test": "welch",
+    "p_holm": 0.15165234660417123
+   },
+   "IndoBERT": {
+    "mean_diff": 0.025562437714512554,
+    "primary_ci95": null,
+    "primary_p": 0.3069534818641513,
+    "test": "welch",
+    "p_holm": 0.3069534818641513
+   },
+   "RoBERTa": {
+    "mean_diff": 0.10298441058931723,
+    "primary_ci95": null,
+    "primary_p": 0.12677042330716454,
+    "test": "welch",
+    "p_holm": 0.2535408466143291
+   },
+   "DeBERTa-v3": {
+    "mean_diff": 0.14037696851781586,
+    "primary_ci95": null,
+    "primary_p": 0.05001287246025259,
+    "test": "welch",
+    "p_holm": 0.15165234660417123
+   }
+  },
+  "k16": {
+   "n_seeds": 10,
+   "mean": 0.434648410897018,
+   "KAPALM": {
+    "mean_diff": 0.09575667865623608,
+    "primary_ci95": [
+     0.04395347040455617,
+     0.147559886907916
+    ],
+    "primary_p": 0.00237070380386154,
+    "a_better_seeds": 10
+   },
+   "Text only": {
+    "mean_diff": 0.10010735598738463,
+    "primary_ci95": [
+     0.028403465386256904,
+     0.17181124658851235
+    ],
+    "primary_p": 0.011582839466385476,
+    "a_better_seeds": 10
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.09112824534229791,
+    "primary_ci95": [
+     0.04083444243607761,
+     0.1414220482485182
+    ],
+    "primary_p": 0.0026813386732424094,
+    "a_better_seeds": 10
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": 0.179516391574233,
+    "primary_ci95": null,
+    "primary_p": 0.012054094300535006,
+    "test": "welch",
+    "p_holm": 0.03349249442636304
+   },
+   "IndoBERT": {
+    "mean_diff": 0.05236356098042694,
+    "primary_ci95": null,
+    "primary_p": 0.00837312360659076,
+    "test": "welch",
+    "p_holm": 0.03349249442636304
+   },
+   "RoBERTa": {
+    "mean_diff": 0.17185391180673504,
+    "primary_ci95": null,
+    "primary_p": 0.015962334014188204,
+    "test": "welch",
+    "p_holm": 0.03349249442636304
+   },
+   "DeBERTa-v3": {
+    "mean_diff": 0.18287965365133096,
+    "primary_ci95": null,
+    "primary_p": 0.009981070676150595,
+    "test": "welch",
+    "p_holm": 0.03349249442636304
+   }
+  },
+  "k100": {
+   "n_seeds": 10,
+   "mean": 0.4906626010091534,
+   "KAPALM": {
+    "mean_diff": 0.05431741323006056,
+    "primary_ci95": [
+     0.026989737711182592,
+     0.08164508874893853
+    ],
+    "primary_p": 0.0014968047975454973,
+    "a_better_seeds": 10
+   },
+   "Text only": {
+    "mean_diff": 0.05908479422965014,
+    "primary_ci95": [
+     0.03318241104762045,
+     0.08498717741167983
+    ],
+    "primary_p": 0.0005950057532629101,
+    "a_better_seeds": 9
+   },
+   "IndoMalayKAPALM (IndoBERT)": {
+    "mean_diff": 0.059235942525956695,
+    "primary_ci95": [
+     0.029776695350983283,
+     0.0886951897009301
+    ],
+    "primary_p": 0.0013885364385434597,
+    "a_better_seeds": 10
+   },
+   "XLM-RoBERTa": {
+    "mean_diff": 0.046863799674862594,
+    "primary_ci95": null,
+    "primary_p": 0.007456533908151295,
+    "test": "welch",
+    "p_holm": 0.02982613563260518
+   },
+   "IndoBERT": {
+    "mean_diff": 0.009514078626247424,
+    "primary_ci95": null,
+    "primary_p": 0.414770116315977,
+    "test": "welch",
+    "p_holm": 0.829540232631954
+   },
+   "RoBERTa": {
+    "mean_diff": 0.0016298274282763314,
+    "primary_ci95": null,
+    "primary_p": 0.8812471855679281,
+    "test": "welch",
+    "p_holm": 0.8812471855679281
+   },
+   "DeBERTa-v3": {
+    "mean_diff": 0.03852819121600887,
+    "primary_ci95": null,
+    "primary_p": 0.0537760518651807,
+    "test": "welch",
+    "p_holm": 0.16132815559554212
+   }
+  }
+ }
+}

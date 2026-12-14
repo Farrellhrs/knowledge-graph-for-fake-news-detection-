@@ -1,0 +1,91 @@
+{
+  "llm_judge": {
+    "link": {
+      "by_stratum": [
+        {
+          "language": "en",
+          "verdict": "likely_incorrect",
+          "n": 200,
+          "precision": 0.72,
+          "ci_low": 0.6541,
+          "ci_high": 0.7776,
+          "population": 7409
+        },
+        {
+          "language": "en",
+          "verdict": "plausible",
+          "n": 200,
+          "precision": 0.8,
+          "ci_low": 0.7391,
+          "ci_high": 0.8495,
+          "population": 33410
+        },
+        {
+          "language": "en",
+          "verdict": "suspicious",
+          "n": 200,
+          "precision": 0.28,
+          "ci_low": 0.2224,
+          "ci_high": 0.3459,
+          "population": 6428
+        }
+      ],
+      "weighted_precision_all": {
+        "estimate": 0.7167,
+        "ci_low": 0.6754,
+        "ci_high": 0.758,
+        "annotated": 600
+      },
+      "weighted_precision_en": {
+        "estimate": 0.7167,
+        "ci_low": 0.6754,
+        "ci_high": 0.758,
+        "annotated": 600
+      }
+    },
+    "normalization": {
+      "by_stratum": [
+        {
+          "language": "en",
+          "verdict": "likely_incorrect",
+          "n": 200,
+          "precision": 0.815,
+          "ci_low": 0.7554,
+          "ci_high": 0.8627,
+          "population": 7409
+        },
+        {
+          "language": "en",
+          "verdict": "plausible",
+          "n": 200,
+          "precision": 0.93,
+          "ci_low": 0.8859,
+          "ci_high": 0.9578,
+          "population": 33410
+        },
+        {
+          "language": "en",
+          "verdict": "suspicious",
+          "n": 200,
+          "precision": 0.61,
+          "ci_low": 0.5409,
+          "ci_high": 0.6749,
+          "population": 6428
+        }
+      ],
+      "weighted_precision_all": {
+        "estimate": 0.8684,
+        "ci_low": 0.8405,
+        "ci_high": 0.8964,
+        "annotated": 600
+      },
+      "weighted_precision_en": {
+        "estimate": 0.8684,
+        "ci_low": 0.8405,
+        "ci_high": 0.8964,
+        "annotated": 600
+      }
+    }
+  },
+  "llm_judge_model": "qwen2.5-72b-instruct-awq"
+}
